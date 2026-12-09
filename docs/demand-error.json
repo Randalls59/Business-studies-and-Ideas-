@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-02T11:57:51.466Z",
-  "status": "success",
-  "errors": []
+  "updated_at": "2026-12-09T00:17:35.257Z",
+  "status": "completed_with_warnings",
+  "errors": [
+    "Google Trends Tucson geography: Google Trends hasn't returned any results for this query."
+  ]
 }
