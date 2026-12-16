@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:17:35.257Z",
+  "updated_at": "2026-12-16T06:46:11.487Z",
   "market": "Tucson, Arizona",
   "status": "complete",
   "methodology_version": "2.0",
@@ -11,7 +11,7 @@
     {
       "name": "Stored Google Maps competitor snapshot",
       "role": "Supply, rating and review-volume demand proxy",
-      "updated_at": "2026-12-08T02:59:20.285Z"
+      "updated_at": "2026-12-15T10:47:26.477Z"
     },
     {
       "name": "Pima Association of Governments",
@@ -29,34 +29,32 @@
     "Traffic figures are published peak-period intersection proxies and do not cover every corridor.",
     "A high score identifies what to test first; it does not prove that a store will succeed."
   ],
-  "errors": [
-    "Google Trends Tucson geography: Google Trends hasn't returned any results for this query."
-  ],
+  "errors": [],
   "competitor_snapshot": {
-    "updated_at": "2026-12-08T02:59:20.285Z",
-    "analyzed_count": 227
+    "updated_at": "2026-12-15T10:47:26.477Z",
+    "analyzed_count": 263
   },
   "tucson_geo_match": {
-    "location": "Tucson (Sierra Vista) AZ",
-    "geo": "789"
+    "location": "Tucson",
+    "geo": null
   },
   "rankings": [
     {
       "key": "juice",
       "label": "Juice / smoothie",
-      "supply_count": 29,
-      "total_reviews": 7030,
+      "supply_count": 33,
+      "total_reviews": 10588,
       "median_reviews": 170,
-      "reviews_per_listing": 242.41379310344828,
-      "weighted_rating": 4.456600284495021,
-      "review_coverage": 0.9655172413793104,
+      "reviews_per_listing": 320.8484848484849,
+      "weighted_rating": 4.477606724593879,
+      "review_coverage": 0.9696969696969697,
       "search_average": 38,
-      "tucson_search_share": 30.5,
+      "tucson_search_share": 29.5,
       "search_index": 81,
-      "review_index": 0,
-      "demand_score": 56,
-      "saturation_score": 0,
-      "opportunity_score": 71,
+      "review_index": 11,
+      "demand_score": 60,
+      "saturation_score": 2,
+      "opportunity_score": 73,
       "confidence_score": 100,
       "verdict": "PROMISING",
       "related_queries": {
@@ -68,8 +66,8 @@
           },
           {
             "query": "tropical",
-            "value": "94",
-            "score": 94
+            "value": "92",
+            "score": 92
           },
           {
             "query": "king smoothie",
@@ -77,14 +75,14 @@
             "score": 49
           },
           {
-            "query": "tropical smoothie cafe",
-            "value": "48",
-            "score": 48
+            "query": "tropical cafe smoothie",
+            "value": "47",
+            "score": 47
           },
           {
             "query": "smoothie near me",
-            "value": "33",
-            "score": 33
+            "value": "32",
+            "score": 32
           },
           {
             "query": "protein smoothie",
@@ -93,55 +91,55 @@
           },
           {
             "query": "smoothie recipe",
-            "value": "23",
-            "score": 23
+            "value": "22",
+            "score": 22
           },
           {
             "query": "banana smoothie",
-            "value": "23",
-            "score": 23
+            "value": "22",
+            "score": 22
           }
         ],
         "rising": [
           {
+            "query": "best smoothie recipes for weight loss",
+            "value": "Breakout",
+            "score": 86750
+          },
+          {
+            "query": "bora bora",
+            "value": "Breakout",
+            "score": 21550
+          },
+          {
             "query": "bora bora smoothie cafe",
             "value": "Breakout",
-            "score": 17950
+            "score": 18050
           },
           {
-            "query": "i saw you on 8th avenue drinking a smoothie",
+            "query": "red cabbage and pineapple smoothie",
             "value": "Breakout",
-            "score": 9450
+            "score": 9300
           },
           {
-            "query": "best smoothie bowls",
+            "query": "tropical smoothie birthday reward",
+            "value": "Breakout",
+            "score": 7500
+          },
+          {
+            "query": "erewhon smoothie price",
             "value": "Breakout",
             "score": 5650
           },
           {
-            "query": "smoothie king delivery",
-            "value": "+4,900%",
-            "score": 4900
+            "query": "farmacy lip smoothie",
+            "value": "+4,700%",
+            "score": 4700
           },
           {
-            "query": "red cabbage and pineapple smoothie",
-            "value": "+3,800%",
-            "score": 3800
-          },
-          {
-            "query": "tropical smoothie birthday reward",
-            "value": "+3,500%",
-            "score": 3500
-          },
-          {
-            "query": "best smoothie recipes for weight loss",
-            "value": "+3,200%",
-            "score": 3200
-          },
-          {
-            "query": "how to make a smoothie bowl",
-            "value": "+1,050%",
-            "score": 1050
+            "query": "high fiber foods",
+            "value": "+4,550%",
+            "score": 4550
           }
         ]
       }
@@ -149,19 +147,19 @@
     {
       "key": "coffee",
       "label": "Coffee / café",
-      "supply_count": 89,
-      "total_reviews": 47709,
-      "median_reviews": 302,
-      "reviews_per_listing": 536.056179775281,
-      "weighted_rating": 4.400683309228867,
-      "review_coverage": 0.9887640449438202,
+      "supply_count": 112,
+      "total_reviews": 56938,
+      "median_reviews": 265.5,
+      "reviews_per_listing": 508.375,
+      "weighted_rating": 4.270550423267414,
+      "review_coverage": 0.9821428571428571,
       "search_average": 45,
-      "tucson_search_share": 26,
+      "tucson_search_share": 27,
       "search_index": 100,
-      "review_index": 51,
-      "demand_score": 79,
+      "review_index": 40,
+      "demand_score": 77,
       "saturation_score": 100,
-      "opportunity_score": 51,
+      "opportunity_score": 50,
       "confidence_score": 100,
       "verdict": "CROWDED",
       "related_queries": {
@@ -173,8 +171,8 @@
           },
           {
             "query": "coffee shop near",
-            "value": "83",
-            "score": 83
+            "value": "82",
+            "score": 82
           },
           {
             "query": "coffee shop near me",
@@ -182,71 +180,71 @@
             "score": 68
           },
           {
-            "query": "coffee shop gilbert",
-            "value": "19",
-            "score": 19
+            "query": "coffee near me",
+            "value": "68",
+            "score": 68
           },
           {
-            "query": "coffee shop menu",
-            "value": "15",
-            "score": 15
+            "query": "coffee shops",
+            "value": "18",
+            "score": 18
+          },
+          {
+            "query": "gilbert coffee shop",
+            "value": "18",
+            "score": 18
           },
           {
             "query": "coach coffee shop",
-            "value": "15",
-            "score": 15
+            "value": "14",
+            "score": 14
           },
           {
-            "query": "nearest coffee shop",
-            "value": "10",
-            "score": 10
-          },
-          {
-            "query": "the coffee shop gilbert",
-            "value": "10",
-            "score": 10
+            "query": "coffee shop menu",
+            "value": "14",
+            "score": 14
           }
         ],
         "rising": [
           {
             "query": "coach coffee shop arizona",
             "value": "Breakout",
-            "score": 25350
+            "score": 23000
+          },
+          {
+            "query": "milk and honey coffee",
+            "value": "Breakout",
+            "score": 22000
+          },
+          {
+            "query": "milk and honey coffee shop",
+            "value": "Breakout",
+            "score": 20300
           },
           {
             "query": "coach coffee shop phoenix",
             "value": "Breakout",
-            "score": 21700
+            "score": 18050
           },
           {
-            "query": "north end coffee shop",
+            "query": "matcha near me",
             "value": "Breakout",
-            "score": 11200
+            "score": 16500
           },
           {
-            "query": "organic coffee shop near me",
+            "query": "the fix coffee shop",
             "value": "Breakout",
-            "score": 7650
+            "score": 15150
           },
           {
-            "query": "coach coffee shop",
-            "value": "+950%",
-            "score": 950
+            "query": "coach cafe",
+            "value": "Breakout",
+            "score": 12100
           },
           {
-            "query": "the village coffee shop",
-            "value": "+450%",
-            "score": 450
-          },
-          {
-            "query": "the coach coffee shop",
-            "value": "+400%",
-            "score": 400
-          },
-          {
-            "query": "nearest coffee shop",
-            "value": "+300%",
-            "score": 300
+            "query": "lala land",
+            "value": "Breakout",
+            "score": 9600
           }
         ]
       }
@@ -254,28 +252,23 @@
     {
       "key": "tea",
       "label": "Tea / boba",
-      "supply_count": 33,
-      "total_reviews": 9851,
-      "median_reviews": 272,
-      "reviews_per_listing": 298.5151515151515,
-      "weighted_rating": 4.669190945081716,
+      "supply_count": 31,
+      "total_reviews": 8426,
+      "median_reviews": 267,
+      "reviews_per_listing": 271.80645161290323,
+      "weighted_rating": 4.626216472822216,
       "review_coverage": 1,
       "search_average": 9,
-      "tucson_search_share": 8,
+      "tucson_search_share": 9,
       "search_index": 3,
-      "review_index": 13,
-      "demand_score": 8,
-      "saturation_score": 7,
+      "review_index": 0,
+      "demand_score": 5,
+      "saturation_score": 0,
       "opportunity_score": 38,
       "confidence_score": 100,
       "verdict": "LOW PROOF",
       "related_queries": {
         "top": [
-          {
-            "query": "boba tea near me",
-            "value": "100",
-            "score": 100
-          },
           {
             "query": "boba near me",
             "value": "100",
@@ -287,9 +280,9 @@
             "score": 99
           },
           {
-            "query": "boba tea company",
-            "value": "77",
-            "score": 77
+            "query": "boba tea near me",
+            "value": "98",
+            "score": 98
           },
           {
             "query": "milk tea boba",
@@ -297,61 +290,61 @@
             "score": 77
           },
           {
+            "query": "boba tea company",
+            "value": "75",
+            "score": 75
+          },
+          {
             "query": "boba tea house",
-            "value": "60",
-            "score": 60
+            "value": "56",
+            "score": 56
+          },
+          {
+            "query": "boba tea menu",
+            "value": "41",
+            "score": 41
           },
           {
             "query": "bubble tea",
-            "value": "38",
-            "score": 38
-          },
-          {
-            "query": "what is boba tea",
-            "value": "33",
-            "score": 33
+            "value": "37",
+            "score": 37
           }
         ],
         "rising": [
           {
             "query": "koko boba tea house",
-            "value": "+550%",
-            "score": 550
+            "value": "Breakout",
+            "score": 88800
           },
           {
-            "query": "boba tea light",
+            "query": "boba tea and snow ice house",
             "value": "+250%",
             "score": 250
           },
           {
-            "query": "boba tea nearby",
-            "value": "+130%",
-            "score": 130
+            "query": "boba tea company near me",
+            "value": "+170%",
+            "score": 170
           },
           {
-            "query": "google doodle games",
-            "value": "+120%",
-            "score": 120
+            "query": "boba tea light",
+            "value": "+100%",
+            "score": 100
           },
           {
-            "query": "google doodles",
-            "value": "+120%",
-            "score": 120
+            "query": "boba near me open now",
+            "value": "+100%",
+            "score": 100
           },
           {
-            "query": "milk tea boba near me",
+            "query": "us boba tea",
             "value": "+80%",
             "score": 80
           },
           {
-            "query": "boba tea company near me",
-            "value": "+60%",
-            "score": 60
-          },
-          {
-            "query": "us boba tea",
-            "value": "+60%",
-            "score": 60
+            "query": "boba tea google game",
+            "value": "+50%",
+            "score": 50
           }
         ]
       }
@@ -359,21 +352,21 @@
     {
       "key": "breakfast",
       "label": "Fast breakfast",
-      "supply_count": 76,
-      "total_reviews": 87783,
-      "median_reviews": 724.5,
-      "reviews_per_listing": 1155.0394736842106,
-      "weighted_rating": 4.367727236480868,
-      "review_coverage": 1,
+      "supply_count": 87,
+      "total_reviews": 112824,
+      "median_reviews": 907,
+      "reviews_per_listing": 1296.8275862068965,
+      "weighted_rating": 4.405528079132099,
+      "review_coverage": 0.9885057471264368,
       "search_average": 8,
       "tucson_search_share": 5,
       "search_index": 0,
       "review_index": 100,
       "demand_score": 35,
-      "saturation_score": 78,
-      "opportunity_score": 30,
+      "saturation_score": 69,
+      "opportunity_score": 34,
       "confidence_score": 100,
-      "verdict": "CROWDED",
+      "verdict": "LOW PROOF",
       "related_queries": {
         "top": [
           {
@@ -383,23 +376,23 @@
           },
           {
             "query": "breakfast sandwich near me",
-            "value": "98",
-            "score": 98
+            "value": "99",
+            "score": 99
           },
           {
             "query": "best breakfast sandwich",
-            "value": "33",
-            "score": 33
+            "value": "35",
+            "score": 35
           },
           {
             "query": "jimmy dean breakfast sandwich",
-            "value": "33",
-            "score": 33
+            "value": "35",
+            "score": 35
           },
           {
             "query": "egg breakfast sandwich",
-            "value": "30",
-            "score": 30
+            "value": "32",
+            "score": 32
           },
           {
             "query": "chicken sandwich",
@@ -407,56 +400,56 @@
             "score": 20
           },
           {
-            "query": "croissant breakfast sandwich",
-            "value": "15",
-            "score": 15
+            "query": "starbucks",
+            "value": "17",
+            "score": 17
           },
           {
-            "query": "breakfast bagel sandwich",
-            "value": "14",
-            "score": 14
+            "query": "croissant breakfast sandwich",
+            "value": "16",
+            "score": 16
           }
         ],
         "rising": [
           {
-            "query": "mcdonalds menu",
+            "query": "korean breakfast sandwich",
             "value": "Breakout",
-            "score": 83250
+            "score": 52900
           },
           {
-            "query": "best fast food breakfast sandwich",
+            "query": "dunkin donuts sourdough breakfast sandwich",
             "value": "Breakout",
-            "score": 59750
+            "score": 35600
           },
           {
             "query": "gluten free breakfast sandwich near me",
             "value": "Breakout",
-            "score": 45350
+            "score": 17750
           },
           {
-            "query": "jimmy dean breakfast sandwich cooking instructions",
+            "query": "kirkland signature breakfast sandwich review",
             "value": "Breakout",
-            "score": 42250
+            "score": 14250
           },
           {
-            "query": "why did starbucks discontinue the impossible breakfast sandwich",
+            "query": "mcdonalds new breakfast sandwich",
             "value": "Breakout",
-            "score": 29200
+            "score": 14200
           },
           {
-            "query": "dunkin sourdough breakfast sandwich",
-            "value": "+250%",
-            "score": 250
+            "query": "did starbucks discontinue the impossible breakfast sandwich",
+            "value": "+1,050%",
+            "score": 1050
           },
           {
-            "query": "dunkin donuts breakfast sandwich",
-            "value": "+90%",
-            "score": 90
+            "query": "dunkin donuts",
+            "value": "+110%",
+            "score": 110
           },
           {
-            "query": "best breakfast sandwich near me",
-            "value": "+90%",
-            "score": 90
+            "query": "mcdonalds menu",
+            "value": "+80%",
+            "score": 80
           }
         ]
       }
@@ -464,22 +457,12 @@
   ],
   "timeline": [
     {
-      "date": "Dec 7 – 13, 2025",
-      "timestamp": "1765065600",
-      "values": {
-        "coffee": 42,
-        "juice": 30,
-        "tea": 7,
-        "breakfast": 5
-      }
-    },
-    {
       "date": "Dec 14 – 20, 2025",
       "timestamp": "1765670400",
       "values": {
-        "coffee": 44,
+        "coffee": 43,
         "juice": 31,
-        "tea": 9,
+        "tea": 10,
         "breakfast": 7
       }
     },
@@ -489,8 +472,8 @@
       "values": {
         "coffee": 46,
         "juice": 29,
-        "tea": 9,
-        "breakfast": 5
+        "tea": 10,
+        "breakfast": 6
       }
     },
     {
@@ -498,7 +481,7 @@
       "timestamp": "1766880000",
       "values": {
         "coffee": 46,
-        "juice": 38,
+        "juice": 37,
         "tea": 10,
         "breakfast": 7
       }
@@ -507,10 +490,10 @@
       "date": "Jan 4 – 10, 2026",
       "timestamp": "1767484800",
       "values": {
-        "coffee": 40,
+        "coffee": 41,
         "juice": 35,
         "tea": 8,
-        "breakfast": 7
+        "breakfast": 8
       }
     },
     {
@@ -519,7 +502,7 @@
       "values": {
         "coffee": 42,
         "juice": 37,
-        "tea": 9,
+        "tea": 10,
         "breakfast": 6
       }
     },
@@ -527,10 +510,10 @@
       "date": "Jan 18 – 24, 2026",
       "timestamp": "1768694400",
       "values": {
-        "coffee": 48,
+        "coffee": 47,
         "juice": 35,
-        "tea": 9,
-        "breakfast": 9
+        "tea": 10,
+        "breakfast": 8
       }
     },
     {
@@ -538,17 +521,17 @@
       "timestamp": "1769299200",
       "values": {
         "coffee": 48,
-        "juice": 36,
-        "tea": 9,
-        "breakfast": 9
+        "juice": 35,
+        "tea": 8,
+        "breakfast": 8
       }
     },
     {
       "date": "Feb 1 – 7, 2026",
       "timestamp": "1769904000",
       "values": {
-        "coffee": 49,
-        "juice": 42,
+        "coffee": 51,
+        "juice": 41,
         "tea": 9,
         "breakfast": 8
       }
@@ -557,19 +540,19 @@
       "date": "Feb 8 – 14, 2026",
       "timestamp": "1770508800",
       "values": {
-        "coffee": 47,
-        "juice": 44,
+        "coffee": 48,
+        "juice": 45,
         "tea": 9,
-        "breakfast": 8
+        "breakfast": 7
       }
     },
     {
       "date": "Feb 15 – 21, 2026",
       "timestamp": "1771113600",
       "values": {
-        "coffee": 56,
+        "coffee": 57,
         "juice": 43,
-        "tea": 8,
+        "tea": 9,
         "breakfast": 10
       }
     },
@@ -577,19 +560,19 @@
       "date": "Feb 22 – 28, 2026",
       "timestamp": "1771718400",
       "values": {
-        "coffee": 45,
+        "coffee": 44,
         "juice": 39,
-        "tea": 9,
-        "breakfast": 5
+        "tea": 8,
+        "breakfast": 7
       }
     },
     {
       "date": "Mar 1 – 7, 2026",
       "timestamp": "1772323200",
       "values": {
-        "coffee": 40,
+        "coffee": 42,
         "juice": 44,
-        "tea": 11,
+        "tea": 10,
         "breakfast": 7
       }
     },
@@ -597,27 +580,27 @@
       "date": "Mar 8 – 14, 2026",
       "timestamp": "1772928000",
       "values": {
-        "coffee": 44,
-        "juice": 42,
+        "coffee": 43,
+        "juice": 41,
         "tea": 11,
-        "breakfast": 9
+        "breakfast": 8
       }
     },
     {
       "date": "Mar 15 – 21, 2026",
       "timestamp": "1773532800",
       "values": {
-        "coffee": 48,
+        "coffee": 47,
         "juice": 43,
-        "tea": 7,
-        "breakfast": 10
+        "tea": 8,
+        "breakfast": 8
       }
     },
     {
       "date": "Mar 22 – 28, 2026",
       "timestamp": "1774137600",
       "values": {
-        "coffee": 42,
+        "coffee": 41,
         "juice": 45,
         "tea": 8,
         "breakfast": 7
@@ -627,10 +610,10 @@
       "date": "Mar 29 – Apr 4, 2026",
       "timestamp": "1774742400",
       "values": {
-        "coffee": 48,
-        "juice": 46,
-        "tea": 9,
-        "breakfast": 8
+        "coffee": 47,
+        "juice": 45,
+        "tea": 8,
+        "breakfast": 7
       }
     },
     {
@@ -638,8 +621,8 @@
       "timestamp": "1775347200",
       "values": {
         "coffee": 52,
-        "juice": 47,
-        "tea": 10,
+        "juice": 48,
+        "tea": 7,
         "breakfast": 9
       }
     },
@@ -649,7 +632,7 @@
       "values": {
         "coffee": 45,
         "juice": 45,
-        "tea": 8,
+        "tea": 10,
         "breakfast": 7
       }
     },
@@ -658,7 +641,7 @@
       "timestamp": "1776556800",
       "values": {
         "coffee": 47,
-        "juice": 46,
+        "juice": 47,
         "tea": 8,
         "breakfast": 8
       }
@@ -670,7 +653,7 @@
         "coffee": 55,
         "juice": 43,
         "tea": 12,
-        "breakfast": 6
+        "breakfast": 7
       }
     },
     {
@@ -678,7 +661,7 @@
       "timestamp": "1777766400",
       "values": {
         "coffee": 44,
-        "juice": 45,
+        "juice": 44,
         "tea": 12,
         "breakfast": 7
       }
@@ -699,16 +682,16 @@
       "values": {
         "coffee": 53,
         "juice": 46,
-        "tea": 12,
-        "breakfast": 8
+        "tea": 11,
+        "breakfast": 6
       }
     },
     {
       "date": "May 24 – 30, 2026",
       "timestamp": "1779580800",
       "values": {
-        "coffee": 53,
-        "juice": 45,
+        "coffee": 55,
+        "juice": 44,
         "tea": 9,
         "breakfast": 8
       }
@@ -717,19 +700,19 @@
       "date": "May 31 – Jun 6, 2026",
       "timestamp": "1780185600",
       "values": {
-        "coffee": 49,
-        "juice": 54,
-        "tea": 11,
-        "breakfast": 10
+        "coffee": 50,
+        "juice": 53,
+        "tea": 9,
+        "breakfast": 11
       }
     },
     {
       "date": "Jun 7 – 13, 2026",
       "timestamp": "1780790400",
       "values": {
-        "coffee": 51,
-        "juice": 51,
-        "tea": 10,
+        "coffee": 50,
+        "juice": 54,
+        "tea": 9,
         "breakfast": 13
       }
     },
@@ -737,19 +720,19 @@
       "date": "Jun 14 – 20, 2026",
       "timestamp": "1781395200",
       "values": {
-        "coffee": 54,
-        "juice": 55,
+        "coffee": 55,
+        "juice": 54,
         "tea": 9,
-        "breakfast": 10
+        "breakfast": 11
       }
     },
     {
       "date": "Jun 21 – 27, 2026",
       "timestamp": "1782000000",
       "values": {
-        "coffee": 55,
+        "coffee": 54,
         "juice": 54,
-        "tea": 7,
+        "tea": 9,
         "breakfast": 9
       }
     },
@@ -757,7 +740,7 @@
       "date": "Jun 28 – Jul 4, 2026",
       "timestamp": "1782604800",
       "values": {
-        "coffee": 46,
+        "coffee": 47,
         "juice": 43,
         "tea": 9,
         "breakfast": 9
@@ -767,9 +750,9 @@
       "date": "Jul 5 – 11, 2026",
       "timestamp": "1783209600",
       "values": {
-        "coffee": 49,
-        "juice": 42,
-        "tea": 9,
+        "coffee": 47,
+        "juice": 40,
+        "tea": 8,
         "breakfast": 9
       }
     },
@@ -777,59 +760,59 @@
       "date": "Jul 12 – 18, 2026",
       "timestamp": "1783814400",
       "values": {
-        "coffee": 42,
-        "juice": 42,
+        "coffee": 41,
+        "juice": 41,
         "tea": 12,
-        "breakfast": 10
+        "breakfast": 11
       }
     },
     {
       "date": "Jul 19 – 25, 2026",
       "timestamp": "1784419200",
       "values": {
-        "coffee": 42,
-        "juice": 39,
+        "coffee": 41,
+        "juice": 38,
         "tea": 9,
-        "breakfast": 8
+        "breakfast": 6
       }
     },
     {
       "date": "Jul 26 – Aug 1, 2026",
       "timestamp": "1785024000",
       "values": {
-        "coffee": 45,
-        "juice": 41,
+        "coffee": 44,
+        "juice": 40,
         "tea": 8,
-        "breakfast": 9
+        "breakfast": 10
       }
     },
     {
       "date": "Aug 2 – 8, 2026",
       "timestamp": "1785628800",
       "values": {
-        "coffee": 39,
+        "coffee": 41,
         "juice": 38,
-        "tea": 9,
-        "breakfast": 7
+        "tea": 10,
+        "breakfast": 8
       }
     },
     {
       "date": "Aug 9 – 15, 2026",
       "timestamp": "1786233600",
       "values": {
-        "coffee": 36,
+        "coffee": 37,
         "juice": 36,
-        "tea": 9,
-        "breakfast": 6
+        "tea": 8,
+        "breakfast": 8
       }
     },
     {
       "date": "Aug 16 – 22, 2026",
       "timestamp": "1786838400",
       "values": {
-        "coffee": 45,
-        "juice": 39,
-        "tea": 9,
+        "coffee": 44,
+        "juice": 38,
+        "tea": 8,
         "breakfast": 9
       }
     },
@@ -837,19 +820,19 @@
       "date": "Aug 23 – 29, 2026",
       "timestamp": "1787443200",
       "values": {
-        "coffee": 39,
+        "coffee": 38,
         "juice": 36,
         "tea": 9,
-        "breakfast": 8
+        "breakfast": 9
       }
     },
     {
       "date": "Aug 30 – Sep 5, 2026",
       "timestamp": "1788048000",
       "values": {
-        "coffee": 43,
+        "coffee": 41,
         "juice": 35,
-        "tea": 5,
+        "tea": 6,
         "breakfast": 9
       }
     },
@@ -857,9 +840,9 @@
       "date": "Sep 6 – 12, 2026",
       "timestamp": "1788652800",
       "values": {
-        "coffee": 47,
+        "coffee": 46,
         "juice": 39,
-        "tea": 7,
+        "tea": 8,
         "breakfast": 8
       }
     },
@@ -867,19 +850,19 @@
       "date": "Sep 13 – 19, 2026",
       "timestamp": "1789257600",
       "values": {
-        "coffee": 47,
-        "juice": 36,
+        "coffee": 46,
+        "juice": 35,
         "tea": 7,
-        "breakfast": 6
+        "breakfast": 7
       }
     },
     {
       "date": "Sep 20 – 26, 2026",
       "timestamp": "1789862400",
       "values": {
-        "coffee": 36,
-        "juice": 35,
-        "tea": 4,
+        "coffee": 37,
+        "juice": 34,
+        "tea": 7,
         "breakfast": 8
       }
     },
@@ -887,10 +870,10 @@
       "date": "Sep 27 – Oct 3, 2026",
       "timestamp": "1790467200",
       "values": {
-        "coffee": 40,
+        "coffee": 39,
         "juice": 31,
         "tea": 10,
-        "breakfast": 7
+        "breakfast": 5
       }
     },
     {
@@ -900,27 +883,27 @@
         "coffee": 46,
         "juice": 31,
         "tea": 7,
-        "breakfast": 9
+        "breakfast": 7
       }
     },
     {
       "date": "Oct 11 – 17, 2026",
       "timestamp": "1791676800",
       "values": {
-        "coffee": 42,
+        "coffee": 41,
         "juice": 28,
-        "tea": 9,
-        "breakfast": 8
+        "tea": 8,
+        "breakfast": 7
       }
     },
     {
       "date": "Oct 18 – 24, 2026",
       "timestamp": "1792281600",
       "values": {
-        "coffee": 35,
-        "juice": 27,
-        "tea": 4,
-        "breakfast": 8
+        "coffee": 36,
+        "juice": 26,
+        "tea": 5,
+        "breakfast": 7
       }
     },
     {
@@ -929,55 +912,55 @@
       "values": {
         "coffee": 40,
         "juice": 25,
-        "tea": 7,
-        "breakfast": 5
+        "tea": 6,
+        "breakfast": 7
       }
     },
     {
       "date": "Nov 1 – 7, 2026",
       "timestamp": "1793491200",
       "values": {
-        "coffee": 41,
-        "juice": 26,
+        "coffee": 39,
+        "juice": 27,
         "tea": 7,
-        "breakfast": 5
+        "breakfast": 6
       }
     },
     {
       "date": "Nov 8 – 14, 2026",
       "timestamp": "1794096000",
       "values": {
-        "coffee": 49,
+        "coffee": 48,
         "juice": 30,
         "tea": 4,
-        "breakfast": 9
+        "breakfast": 10
       }
     },
     {
       "date": "Nov 15 – 21, 2026",
       "timestamp": "1794700800",
       "values": {
-        "coffee": 47,
-        "juice": 26,
-        "tea": 7,
-        "breakfast": 8
+        "coffee": 46,
+        "juice": 28,
+        "tea": 5,
+        "breakfast": 9
       }
     },
     {
       "date": "Nov 22 – 28, 2026",
       "timestamp": "1795305600",
       "values": {
-        "coffee": 51,
-        "juice": 23,
-        "tea": 8,
-        "breakfast": 6
+        "coffee": 56,
+        "juice": 21,
+        "tea": 7,
+        "breakfast": 7
       }
     },
     {
       "date": "Nov 29 – Dec 5, 2026",
       "timestamp": "1795910400",
       "values": {
-        "coffee": 39,
+        "coffee": 42,
         "juice": 24,
         "tea": 7,
         "breakfast": 7
@@ -987,10 +970,20 @@
       "date": "Dec 6 – 12, 2026",
       "timestamp": "1796515200",
       "values": {
-        "coffee": 43,
+        "coffee": 41,
         "juice": 25,
         "tea": 7,
-        "breakfast": 8
+        "breakfast": 7
+      }
+    },
+    {
+      "date": "Dec 13 – 19, 2026",
+      "timestamp": "1797120000",
+      "values": {
+        "coffee": 36,
+        "juice": 24,
+        "tea": 7,
+        "breakfast": 6
       }
     }
   ],
@@ -998,345 +991,143 @@
     "coffee": [
       {
         "name": "Wilmot Road",
-        "total_listings": 7,
-        "total_reviews": 4970,
-        "reviews_per_listing": 710,
-        "traffic_peak_proxy": 12739.75,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 4
-        },
-        "category": "coffee",
-        "category_supply": 2,
-        "white_space_score": 86,
-        "demand_base_score": 60,
-        "gap_score": 68,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,740 vehicles; 7 relevant businesses; 2 coffee / café listings; 710 reviews per listing."
-      },
-      {
-        "name": "Golf Links Road",
-        "total_listings": 4,
-        "total_reviews": 1578,
-        "reviews_per_listing": 394.5,
-        "traffic_peak_proxy": 13075.5,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 1,
-          "tea": 1,
-          "breakfast": 0
-        },
-        "category": "coffee",
-        "category_supply": 2,
-        "white_space_score": 86,
-        "demand_base_score": 57,
-        "gap_score": 66,
-        "confidence_score": 88,
-        "rationale": "Peak-count proxy 13,076 vehicles; 4 relevant businesses; 2 coffee / café listings; 395 reviews per listing."
-      },
-      {
-        "name": "Campbell Avenue",
-        "total_listings": 13,
-        "total_reviews": 9118,
-        "reviews_per_listing": 701.3846153846154,
-        "traffic_peak_proxy": 12652,
-        "category_counts": {
-          "coffee": 5,
-          "juice": 3,
-          "tea": 1,
-          "breakfast": 4
-        },
-        "category": "coffee",
-        "category_supply": 5,
-        "white_space_score": 64,
-        "demand_base_score": 66,
-        "gap_score": 65,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,652 vehicles; 13 relevant businesses; 5 coffee / café listings; 701 reviews per listing."
-      },
-      {
-        "name": "Speedway Boulevard",
-        "total_listings": 12,
-        "total_reviews": 7423,
-        "reviews_per_listing": 618.5833333333334,
-        "traffic_peak_proxy": 12538.166666666666,
-        "category_counts": {
-          "coffee": 4,
-          "juice": 0,
-          "tea": 5,
-          "breakfast": 3
-        },
-        "category": "coffee",
-        "category_supply": 4,
-        "white_space_score": 71,
-        "demand_base_score": 61,
-        "gap_score": 64,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,538 vehicles; 12 relevant businesses; 4 coffee / café listings; 619 reviews per listing."
-      },
-      {
-        "name": "22nd Street",
-        "total_listings": 13,
-        "total_reviews": 9994,
-        "reviews_per_listing": 768.7692307692307,
-        "traffic_peak_proxy": 12271,
-        "category_counts": {
-          "coffee": 4,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 8
-        },
-        "category": "coffee",
-        "category_supply": 4,
-        "white_space_score": 71,
-        "demand_base_score": 58,
-        "gap_score": 62,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,271 vehicles; 13 relevant businesses; 4 coffee / café listings; 769 reviews per listing."
-      },
-      {
-        "name": "Sixth Avenue",
         "total_listings": 6,
-        "total_reviews": 5120,
-        "reviews_per_listing": 853.3333333333334,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 1,
-          "tea": 0,
-          "breakfast": 3
-        },
-        "category": "coffee",
-        "category_supply": 2,
-        "white_space_score": 86,
-        "demand_base_score": 45,
-        "gap_score": 57,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 6 relevant businesses; 2 coffee / café listings; 853 reviews per listing."
-      },
-      {
-        "name": "Broadway Boulevard",
-        "total_listings": 34,
-        "total_reviews": 31549,
-        "reviews_per_listing": 927.9117647058823,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 14,
-          "juice": 4,
-          "tea": 7,
-          "breakfast": 9
-        },
-        "category": "coffee",
-        "category_supply": 14,
-        "white_space_score": 0,
-        "demand_base_score": 78,
-        "gap_score": 55,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 34 relevant businesses; 14 coffee / café listings; 928 reviews per listing."
-      },
-      {
-        "name": "Irvington Road",
-        "total_listings": 5,
-        "total_reviews": 3286,
-        "reviews_per_listing": 657.2,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 2
-        },
-        "category": "coffee",
-        "category_supply": 2,
-        "white_space_score": 86,
-        "demand_base_score": 41,
-        "gap_score": 55,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 5 relevant businesses; 2 coffee / café listings; 657 reviews per listing."
-      },
-      {
-        "name": "Kolb Road",
-        "total_listings": 3,
-        "total_reviews": 1693,
-        "reviews_per_listing": 564.3333333333334,
-        "traffic_peak_proxy": 12488.625,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 0,
-          "tea": 0,
-          "breakfast": 1
-        },
-        "category": "coffee",
-        "category_supply": 2,
-        "white_space_score": 86,
-        "demand_base_score": 42,
-        "gap_score": 55,
-        "confidence_score": 88,
-        "rationale": "Peak-count proxy 12,489 vehicles; 3 relevant businesses; 2 coffee / café listings; 564 reviews per listing."
-      },
-      {
-        "name": "First Avenue",
-        "total_listings": 3,
-        "total_reviews": 1373,
-        "reviews_per_listing": 457.6666666666667,
-        "traffic_peak_proxy": null,
+        "total_reviews": 4770,
+        "reviews_per_listing": 795,
+        "traffic_peak_proxy": 12739.75,
         "category_counts": {
           "coffee": 0,
-          "juice": 0,
-          "tea": 2,
-          "breakfast": 1
+          "juice": 1,
+          "tea": 0,
+          "breakfast": 5
         },
         "category": "coffee",
-        "category_supply": 0,
-        "white_space_score": 100,
-        "demand_base_score": 32,
-        "gap_score": 52,
-        "confidence_score": 63,
-        "rationale": "No official peak-count proxy; 3 relevant businesses; 0 coffee / café listings; 458 reviews per listing."
-      },
-      {
-        "name": "Houghton Road",
-        "total_listings": 7,
-        "total_reviews": 1956,
-        "reviews_per_listing": 279.42857142857144,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 2,
-          "tea": 1,
-          "breakfast": 2
-        },
-        "category": "coffee",
-        "category_supply": 2,
-        "white_space_score": 86,
-        "demand_base_score": 38,
-        "gap_score": 52,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 7 relevant businesses; 2 coffee / café listings; 279 reviews per listing."
-      },
-      {
-        "name": "Valencia Road",
-        "total_listings": 12,
-        "total_reviews": 16223,
-        "reviews_per_listing": 1351.9166666666667,
-        "traffic_peak_proxy": 11264,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 2,
-          "tea": 1,
-          "breakfast": 7
-        },
-        "category": "coffee",
-        "category_supply": 2,
-        "white_space_score": 86,
-        "demand_base_score": 36,
-        "gap_score": 51,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 11,264 vehicles; 12 relevant businesses; 2 coffee / café listings; 1,352 reviews per listing."
-      }
-    ],
-    "juice": [
-      {
-        "name": "Speedway Boulevard",
-        "total_listings": 12,
-        "total_reviews": 7423,
-        "reviews_per_listing": 618.5833333333334,
-        "traffic_peak_proxy": 12538.166666666666,
-        "category_counts": {
-          "coffee": 4,
-          "juice": 0,
-          "tea": 5,
-          "breakfast": 3
-        },
-        "category": "juice",
-        "category_supply": 0,
-        "white_space_score": 100,
-        "demand_base_score": 61,
-        "gap_score": 73,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,538 vehicles; 12 relevant businesses; 0 juice / smoothie listings; 619 reviews per listing."
-      },
-      {
-        "name": "Wilmot Road",
-        "total_listings": 7,
-        "total_reviews": 4970,
-        "reviews_per_listing": 710,
-        "traffic_peak_proxy": 12739.75,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 4
-        },
-        "category": "juice",
         "category_supply": 0,
         "white_space_score": 100,
         "demand_base_score": 60,
         "gap_score": 72,
         "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,740 vehicles; 7 relevant businesses; 0 juice / smoothie listings; 710 reviews per listing."
+        "rationale": "Peak-count proxy 12,740 vehicles; 6 relevant businesses; 0 coffee / café listings; 795 reviews per listing."
       },
       {
-        "name": "22nd Street",
-        "total_listings": 13,
-        "total_reviews": 9994,
-        "reviews_per_listing": 768.7692307692307,
-        "traffic_peak_proxy": 12271,
+        "name": "Oracle Road",
+        "total_listings": 8,
+        "total_reviews": 14643,
+        "reviews_per_listing": 1830.375,
+        "traffic_peak_proxy": null,
         "category_counts": {
-          "coffee": 4,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 8
+          "coffee": 1,
+          "juice": 1,
+          "tea": 2,
+          "breakfast": 4
         },
-        "category": "juice",
-        "category_supply": 0,
-        "white_space_score": 100,
-        "demand_base_score": 58,
-        "gap_score": 71,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,271 vehicles; 13 relevant businesses; 0 juice / smoothie listings; 769 reviews per listing."
+        "category": "coffee",
+        "category_supply": 1,
+        "white_space_score": 91,
+        "demand_base_score": 56,
+        "gap_score": 67,
+        "confidence_score": 75,
+        "rationale": "No official peak-count proxy; 8 relevant businesses; 1 coffee / café listings; 1,830 reviews per listing."
       },
       {
         "name": "Golf Links Road",
-        "total_listings": 4,
-        "total_reviews": 1578,
-        "reviews_per_listing": 394.5,
+        "total_listings": 10,
+        "total_reviews": 5819,
+        "reviews_per_listing": 581.9,
         "traffic_peak_proxy": 13075.5,
         "category_counts": {
-          "coffee": 2,
-          "juice": 1,
-          "tea": 1,
-          "breakfast": 0
-        },
-        "category": "juice",
-        "category_supply": 1,
-        "white_space_score": 75,
-        "demand_base_score": 57,
-        "gap_score": 62,
-        "confidence_score": 88,
-        "rationale": "Peak-count proxy 13,076 vehicles; 4 relevant businesses; 1 juice / smoothie listings; 395 reviews per listing."
-      },
-      {
-        "name": "Irvington Road",
-        "total_listings": 5,
-        "total_reviews": 3286,
-        "reviews_per_listing": 657.2,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
+          "coffee": 5,
           "juice": 0,
           "tea": 1,
-          "breakfast": 2
+          "breakfast": 4
         },
-        "category": "juice",
-        "category_supply": 0,
-        "white_space_score": 100,
-        "demand_base_score": 41,
-        "gap_score": 59,
+        "category": "coffee",
+        "category_supply": 5,
+        "white_space_score": 55,
+        "demand_base_score": 72,
+        "gap_score": 67,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 13,076 vehicles; 10 relevant businesses; 5 coffee / café listings; 582 reviews per listing."
+      },
+      {
+        "name": "Campbell Avenue",
+        "total_listings": 18,
+        "total_reviews": 9783,
+        "reviews_per_listing": 543.5,
+        "traffic_peak_proxy": 12652,
+        "category_counts": {
+          "coffee": 6,
+          "juice": 4,
+          "tea": 2,
+          "breakfast": 6
+        },
+        "category": "coffee",
+        "category_supply": 6,
+        "white_space_score": 45,
+        "demand_base_score": 71,
+        "gap_score": 63,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,652 vehicles; 18 relevant businesses; 6 coffee / café listings; 544 reviews per listing."
+      },
+      {
+        "name": "Speedway Boulevard",
+        "total_listings": 16,
+        "total_reviews": 10053,
+        "reviews_per_listing": 628.3125,
+        "traffic_peak_proxy": 12538.166666666666,
+        "category_counts": {
+          "coffee": 5,
+          "juice": 1,
+          "tea": 5,
+          "breakfast": 5
+        },
+        "category": "coffee",
+        "category_supply": 5,
+        "white_space_score": 55,
+        "demand_base_score": 67,
+        "gap_score": 63,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,538 vehicles; 16 relevant businesses; 5 coffee / café listings; 628 reviews per listing."
+      },
+      {
+        "name": "Broadway Boulevard",
+        "total_listings": 32,
+        "total_reviews": 32699,
+        "reviews_per_listing": 1021.84375,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 9,
+          "juice": 4,
+          "tea": 7,
+          "breakfast": 12
+        },
+        "category": "coffee",
+        "category_supply": 9,
+        "white_space_score": 18,
+        "demand_base_score": 78,
+        "gap_score": 60,
         "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 5 relevant businesses; 0 juice / smoothie listings; 657 reviews per listing."
+        "rationale": "No official peak-count proxy; 32 relevant businesses; 9 coffee / café listings; 1,022 reviews per listing."
+      },
+      {
+        "name": "Grant Road",
+        "total_listings": 13,
+        "total_reviews": 23954,
+        "reviews_per_listing": 1842.6153846153845,
+        "traffic_peak_proxy": 11546.166666666666,
+        "category_counts": {
+          "coffee": 2,
+          "juice": 2,
+          "tea": 1,
+          "breakfast": 8
+        },
+        "category": "coffee",
+        "category_supply": 2,
+        "white_space_score": 82,
+        "demand_base_score": 47,
+        "gap_score": 58,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 11,546 vehicles; 13 relevant businesses; 2 coffee / café listings; 1,843 reviews per listing."
       },
       {
         "name": "Kolb Road",
@@ -1345,7 +1136,249 @@
         "reviews_per_listing": 564.3333333333334,
         "traffic_peak_proxy": 12488.625,
         "category_counts": {
+          "coffee": 1,
+          "juice": 0,
+          "tea": 0,
+          "breakfast": 2
+        },
+        "category": "coffee",
+        "category_supply": 1,
+        "white_space_score": 91,
+        "demand_base_score": 44,
+        "gap_score": 58,
+        "confidence_score": 88,
+        "rationale": "Peak-count proxy 12,489 vehicles; 3 relevant businesses; 1 coffee / café listings; 564 reviews per listing."
+      },
+      {
+        "name": "22nd Street",
+        "total_listings": 13,
+        "total_reviews": 12917,
+        "reviews_per_listing": 993.6153846153846,
+        "traffic_peak_proxy": 12271,
+        "category_counts": {
+          "coffee": 6,
+          "juice": 2,
+          "tea": 0,
+          "breakfast": 5
+        },
+        "category": "coffee",
+        "category_supply": 6,
+        "white_space_score": 45,
+        "demand_base_score": 61,
+        "gap_score": 56,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,271 vehicles; 13 relevant businesses; 6 coffee / café listings; 994 reviews per listing."
+      },
+      {
+        "name": "First Avenue",
+        "total_listings": 4,
+        "total_reviews": 1401,
+        "reviews_per_listing": 350.25,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 0,
+          "juice": 0,
+          "tea": 2,
+          "breakfast": 2
+        },
+        "category": "coffee",
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 35,
+        "gap_score": 55,
+        "confidence_score": 63,
+        "rationale": "No official peak-count proxy; 4 relevant businesses; 0 coffee / café listings; 350 reviews per listing."
+      },
+      {
+        "name": "Alvernon Way",
+        "total_listings": 2,
+        "total_reviews": 2228,
+        "reviews_per_listing": 1114,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 1,
+          "juice": 0,
+          "tea": 0,
+          "breakfast": 1
+        },
+        "category": "coffee",
+        "category_supply": 1,
+        "white_space_score": 91,
+        "demand_base_score": 38,
+        "gap_score": 54,
+        "confidence_score": 63,
+        "rationale": "No official peak-count proxy; 2 relevant businesses; 1 coffee / café listings; 1,114 reviews per listing."
+      },
+      {
+        "name": "Sixth Avenue",
+        "total_listings": 5,
+        "total_reviews": 2061,
+        "reviews_per_listing": 412.2,
+        "traffic_peak_proxy": null,
+        "category_counts": {
           "coffee": 2,
+          "juice": 1,
+          "tea": 0,
+          "breakfast": 2
+        },
+        "category": "coffee",
+        "category_supply": 2,
+        "white_space_score": 82,
+        "demand_base_score": 39,
+        "gap_score": 52,
+        "confidence_score": 75,
+        "rationale": "No official peak-count proxy; 5 relevant businesses; 2 coffee / café listings; 412 reviews per listing."
+      }
+    ],
+    "juice": [
+      {
+        "name": "Golf Links Road",
+        "total_listings": 10,
+        "total_reviews": 5819,
+        "reviews_per_listing": 581.9,
+        "traffic_peak_proxy": 13075.5,
+        "category_counts": {
+          "coffee": 5,
+          "juice": 0,
+          "tea": 1,
+          "breakfast": 4
+        },
+        "category": "juice",
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 72,
+        "gap_score": 80,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 13,076 vehicles; 10 relevant businesses; 0 juice / smoothie listings; 582 reviews per listing."
+      },
+      {
+        "name": "Speedway Boulevard",
+        "total_listings": 16,
+        "total_reviews": 10053,
+        "reviews_per_listing": 628.3125,
+        "traffic_peak_proxy": 12538.166666666666,
+        "category_counts": {
+          "coffee": 5,
+          "juice": 1,
+          "tea": 5,
+          "breakfast": 5
+        },
+        "category": "juice",
+        "category_supply": 1,
+        "white_space_score": 75,
+        "demand_base_score": 67,
+        "gap_score": 69,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,538 vehicles; 16 relevant businesses; 1 juice / smoothie listings; 628 reviews per listing."
+      },
+      {
+        "name": "Wilmot Road",
+        "total_listings": 6,
+        "total_reviews": 4770,
+        "reviews_per_listing": 795,
+        "traffic_peak_proxy": 12739.75,
+        "category_counts": {
+          "coffee": 0,
+          "juice": 1,
+          "tea": 0,
+          "breakfast": 5
+        },
+        "category": "juice",
+        "category_supply": 1,
+        "white_space_score": 75,
+        "demand_base_score": 60,
+        "gap_score": 65,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,740 vehicles; 6 relevant businesses; 1 juice / smoothie listings; 795 reviews per listing."
+      },
+      {
+        "name": "Oracle Road",
+        "total_listings": 8,
+        "total_reviews": 14643,
+        "reviews_per_listing": 1830.375,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 1,
+          "juice": 1,
+          "tea": 2,
+          "breakfast": 4
+        },
+        "category": "juice",
+        "category_supply": 1,
+        "white_space_score": 75,
+        "demand_base_score": 56,
+        "gap_score": 62,
+        "confidence_score": 75,
+        "rationale": "No official peak-count proxy; 8 relevant businesses; 1 juice / smoothie listings; 1,830 reviews per listing."
+      },
+      {
+        "name": "Kolb Road",
+        "total_listings": 3,
+        "total_reviews": 1693,
+        "reviews_per_listing": 564.3333333333334,
+        "traffic_peak_proxy": 12488.625,
+        "category_counts": {
+          "coffee": 1,
+          "juice": 0,
+          "tea": 0,
+          "breakfast": 2
+        },
+        "category": "juice",
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 44,
+        "gap_score": 61,
+        "confidence_score": 88,
+        "rationale": "Peak-count proxy 12,489 vehicles; 3 relevant businesses; 0 juice / smoothie listings; 564 reviews per listing."
+      },
+      {
+        "name": "22nd Street",
+        "total_listings": 13,
+        "total_reviews": 12917,
+        "reviews_per_listing": 993.6153846153846,
+        "traffic_peak_proxy": 12271,
+        "category_counts": {
+          "coffee": 6,
+          "juice": 2,
+          "tea": 0,
+          "breakfast": 5
+        },
+        "category": "juice",
+        "category_supply": 2,
+        "white_space_score": 50,
+        "demand_base_score": 61,
+        "gap_score": 58,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,271 vehicles; 13 relevant businesses; 2 juice / smoothie listings; 994 reviews per listing."
+      },
+      {
+        "name": "Irvington Road",
+        "total_listings": 7,
+        "total_reviews": 2028,
+        "reviews_per_listing": 289.7142857142857,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 6,
+          "juice": 0,
+          "tea": 1,
+          "breakfast": 0
+        },
+        "category": "juice",
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 40,
+        "gap_score": 58,
+        "confidence_score": 75,
+        "rationale": "No official peak-count proxy; 7 relevant businesses; 0 juice / smoothie listings; 290 reviews per listing."
+      },
+      {
+        "name": "Alvernon Way",
+        "total_listings": 2,
+        "total_reviews": 2228,
+        "reviews_per_listing": 1114,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 1,
           "juice": 0,
           "tea": 0,
           "breakfast": 1
@@ -1353,42 +1386,22 @@
         "category": "juice",
         "category_supply": 0,
         "white_space_score": 100,
-        "demand_base_score": 42,
-        "gap_score": 59,
-        "confidence_score": 88,
-        "rationale": "Peak-count proxy 12,489 vehicles; 3 relevant businesses; 0 juice / smoothie listings; 564 reviews per listing."
-      },
-      {
-        "name": "Tanque Verde Road",
-        "total_listings": 16,
-        "total_reviews": 9415,
-        "reviews_per_listing": 588.4375,
-        "traffic_peak_proxy": 11428,
-        "category_counts": {
-          "coffee": 12,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 3
-        },
-        "category": "juice",
-        "category_supply": 0,
-        "white_space_score": 100,
         "demand_base_score": 38,
         "gap_score": 57,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 11,428 vehicles; 16 relevant businesses; 0 juice / smoothie listings; 588 reviews per listing."
+        "confidence_score": 63,
+        "rationale": "No official peak-count proxy; 2 relevant businesses; 0 juice / smoothie listings; 1,114 reviews per listing."
       },
       {
         "name": "Broadway Boulevard",
-        "total_listings": 34,
-        "total_reviews": 31549,
-        "reviews_per_listing": 927.9117647058823,
+        "total_listings": 32,
+        "total_reviews": 32699,
+        "reviews_per_listing": 1021.84375,
         "traffic_peak_proxy": null,
         "category_counts": {
-          "coffee": 14,
+          "coffee": 9,
           "juice": 4,
           "tea": 7,
-          "breakfast": 9
+          "breakfast": 12
         },
         "category": "juice",
         "category_supply": 4,
@@ -1396,118 +1409,78 @@
         "demand_base_score": 78,
         "gap_score": 55,
         "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 34 relevant businesses; 4 juice / smoothie listings; 928 reviews per listing."
+        "rationale": "No official peak-count proxy; 32 relevant businesses; 4 juice / smoothie listings; 1,022 reviews per listing."
       },
       {
-        "name": "Sixth Avenue",
-        "total_listings": 6,
-        "total_reviews": 5120,
-        "reviews_per_listing": 853.3333333333334,
+        "name": "First Avenue",
+        "total_listings": 4,
+        "total_reviews": 1401,
+        "reviews_per_listing": 350.25,
         "traffic_peak_proxy": null,
         "category_counts": {
-          "coffee": 2,
-          "juice": 1,
-          "tea": 0,
-          "breakfast": 3
+          "coffee": 0,
+          "juice": 0,
+          "tea": 2,
+          "breakfast": 2
         },
         "category": "juice",
-        "category_supply": 1,
-        "white_space_score": 75,
-        "demand_base_score": 45,
-        "gap_score": 54,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 6 relevant businesses; 1 juice / smoothie listings; 853 reviews per listing."
-      },
-      {
-        "name": "Campbell Avenue",
-        "total_listings": 13,
-        "total_reviews": 9118,
-        "reviews_per_listing": 701.3846153846154,
-        "traffic_peak_proxy": 12652,
-        "category_counts": {
-          "coffee": 5,
-          "juice": 3,
-          "tea": 1,
-          "breakfast": 4
-        },
-        "category": "juice",
-        "category_supply": 3,
-        "white_space_score": 25,
-        "demand_base_score": 66,
-        "gap_score": 54,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,652 vehicles; 13 relevant businesses; 3 juice / smoothie listings; 701 reviews per listing."
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 35,
+        "gap_score": 55,
+        "confidence_score": 63,
+        "rationale": "No official peak-count proxy; 4 relevant businesses; 0 juice / smoothie listings; 350 reviews per listing."
       },
       {
         "name": "Stone Avenue",
-        "total_listings": 5,
-        "total_reviews": 1449,
-        "reviews_per_listing": 289.8,
+        "total_listings": 3,
+        "total_reviews": 1278,
+        "reviews_per_listing": 426,
         "traffic_peak_proxy": null,
         "category_counts": {
           "coffee": 3,
           "juice": 0,
-          "tea": 1,
-          "breakfast": 1
+          "tea": 0,
+          "breakfast": 0
         },
         "category": "juice",
         "category_supply": 0,
         "white_space_score": 100,
         "demand_base_score": 34,
         "gap_score": 54,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 5 relevant businesses; 0 juice / smoothie listings; 290 reviews per listing."
+        "confidence_score": 63,
+        "rationale": "No official peak-count proxy; 3 relevant businesses; 0 juice / smoothie listings; 426 reviews per listing."
       },
       {
-        "name": "First Avenue",
-        "total_listings": 3,
-        "total_reviews": 1373,
-        "reviews_per_listing": 457.6666666666667,
-        "traffic_peak_proxy": null,
+        "name": "Campbell Avenue",
+        "total_listings": 18,
+        "total_reviews": 9783,
+        "reviews_per_listing": 543.5,
+        "traffic_peak_proxy": 12652,
         "category_counts": {
-          "coffee": 0,
-          "juice": 0,
+          "coffee": 6,
+          "juice": 4,
           "tea": 2,
-          "breakfast": 1
+          "breakfast": 6
         },
         "category": "juice",
-        "category_supply": 0,
-        "white_space_score": 100,
-        "demand_base_score": 32,
-        "gap_score": 52,
-        "confidence_score": 63,
-        "rationale": "No official peak-count proxy; 3 relevant businesses; 0 juice / smoothie listings; 458 reviews per listing."
+        "category_supply": 4,
+        "white_space_score": 0,
+        "demand_base_score": 71,
+        "gap_score": 50,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,652 vehicles; 18 relevant businesses; 4 juice / smoothie listings; 544 reviews per listing."
       }
     ],
     "tea": [
       {
-        "name": "Campbell Avenue",
-        "total_listings": 13,
-        "total_reviews": 9118,
-        "reviews_per_listing": 701.3846153846154,
-        "traffic_peak_proxy": 12652,
+        "name": "Golf Links Road",
+        "total_listings": 10,
+        "total_reviews": 5819,
+        "reviews_per_listing": 581.9,
+        "traffic_peak_proxy": 13075.5,
         "category_counts": {
           "coffee": 5,
-          "juice": 3,
-          "tea": 1,
-          "breakfast": 4
-        },
-        "category": "tea",
-        "category_supply": 1,
-        "white_space_score": 86,
-        "demand_base_score": 66,
-        "gap_score": 72,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,652 vehicles; 13 relevant businesses; 1 tea / boba listings; 701 reviews per listing."
-      },
-      {
-        "name": "Wilmot Road",
-        "total_listings": 7,
-        "total_reviews": 4970,
-        "reviews_per_listing": 710,
-        "traffic_peak_proxy": 12739.75,
-        "category_counts": {
-          "coffee": 2,
           "juice": 0,
           "tea": 1,
           "breakfast": 4
@@ -1515,70 +1488,90 @@
         "category": "tea",
         "category_supply": 1,
         "white_space_score": 86,
-        "demand_base_score": 60,
-        "gap_score": 68,
+        "demand_base_score": 72,
+        "gap_score": 76,
         "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,740 vehicles; 7 relevant businesses; 1 tea / boba listings; 710 reviews per listing."
+        "rationale": "Peak-count proxy 13,076 vehicles; 10 relevant businesses; 1 tea / boba listings; 582 reviews per listing."
       },
       {
         "name": "22nd Street",
         "total_listings": 13,
-        "total_reviews": 9994,
-        "reviews_per_listing": 768.7692307692307,
+        "total_reviews": 12917,
+        "reviews_per_listing": 993.6153846153846,
         "traffic_peak_proxy": 12271,
         "category_counts": {
-          "coffee": 4,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 8
-        },
-        "category": "tea",
-        "category_supply": 1,
-        "white_space_score": 86,
-        "demand_base_score": 58,
-        "gap_score": 66,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,271 vehicles; 13 relevant businesses; 1 tea / boba listings; 769 reviews per listing."
-      },
-      {
-        "name": "Golf Links Road",
-        "total_listings": 4,
-        "total_reviews": 1578,
-        "reviews_per_listing": 394.5,
-        "traffic_peak_proxy": 13075.5,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 1,
-          "tea": 1,
-          "breakfast": 0
-        },
-        "category": "tea",
-        "category_supply": 1,
-        "white_space_score": 86,
-        "demand_base_score": 57,
-        "gap_score": 66,
-        "confidence_score": 88,
-        "rationale": "Peak-count proxy 13,076 vehicles; 4 relevant businesses; 1 tea / boba listings; 395 reviews per listing."
-      },
-      {
-        "name": "Sixth Avenue",
-        "total_listings": 6,
-        "total_reviews": 5120,
-        "reviews_per_listing": 853.3333333333334,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 1,
+          "coffee": 6,
+          "juice": 2,
           "tea": 0,
-          "breakfast": 3
+          "breakfast": 5
         },
         "category": "tea",
         "category_supply": 0,
         "white_space_score": 100,
-        "demand_base_score": 45,
-        "gap_score": 62,
+        "demand_base_score": 61,
+        "gap_score": 73,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,271 vehicles; 13 relevant businesses; 0 tea / boba listings; 994 reviews per listing."
+      },
+      {
+        "name": "Wilmot Road",
+        "total_listings": 6,
+        "total_reviews": 4770,
+        "reviews_per_listing": 795,
+        "traffic_peak_proxy": 12739.75,
+        "category_counts": {
+          "coffee": 0,
+          "juice": 1,
+          "tea": 0,
+          "breakfast": 5
+        },
+        "category": "tea",
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 60,
+        "gap_score": 72,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,740 vehicles; 6 relevant businesses; 0 tea / boba listings; 795 reviews per listing."
+      },
+      {
+        "name": "Campbell Avenue",
+        "total_listings": 18,
+        "total_reviews": 9783,
+        "reviews_per_listing": 543.5,
+        "traffic_peak_proxy": 12652,
+        "category_counts": {
+          "coffee": 6,
+          "juice": 4,
+          "tea": 2,
+          "breakfast": 6
+        },
+        "category": "tea",
+        "category_supply": 2,
+        "white_space_score": 71,
+        "demand_base_score": 71,
+        "gap_score": 71,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,652 vehicles; 18 relevant businesses; 2 tea / boba listings; 544 reviews per listing."
+      },
+      {
+        "name": "Oracle Road",
+        "total_listings": 8,
+        "total_reviews": 14643,
+        "reviews_per_listing": 1830.375,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 1,
+          "juice": 1,
+          "tea": 2,
+          "breakfast": 4
+        },
+        "category": "tea",
+        "category_supply": 2,
+        "white_space_score": 71,
+        "demand_base_score": 56,
+        "gap_score": 61,
         "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 6 relevant businesses; 0 tea / boba listings; 853 reviews per listing."
+        "rationale": "No official peak-count proxy; 8 relevant businesses; 2 tea / boba listings; 1,830 reviews per listing."
       },
       {
         "name": "Kolb Road",
@@ -1587,7 +1580,67 @@
         "reviews_per_listing": 564.3333333333334,
         "traffic_peak_proxy": 12488.625,
         "category_counts": {
+          "coffee": 1,
+          "juice": 0,
+          "tea": 0,
+          "breakfast": 2
+        },
+        "category": "tea",
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 44,
+        "gap_score": 61,
+        "confidence_score": 88,
+        "rationale": "Peak-count proxy 12,489 vehicles; 3 relevant businesses; 0 tea / boba listings; 564 reviews per listing."
+      },
+      {
+        "name": "Houghton Road",
+        "total_listings": 8,
+        "total_reviews": 2696,
+        "reviews_per_listing": 337,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 4,
+          "juice": 2,
+          "tea": 0,
+          "breakfast": 2
+        },
+        "category": "tea",
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 43,
+        "gap_score": 60,
+        "confidence_score": 75,
+        "rationale": "No official peak-count proxy; 8 relevant businesses; 0 tea / boba listings; 337 reviews per listing."
+      },
+      {
+        "name": "Grant Road",
+        "total_listings": 13,
+        "total_reviews": 23954,
+        "reviews_per_listing": 1842.6153846153845,
+        "traffic_peak_proxy": 11546.166666666666,
+        "category_counts": {
           "coffee": 2,
+          "juice": 2,
+          "tea": 1,
+          "breakfast": 8
+        },
+        "category": "tea",
+        "category_supply": 1,
+        "white_space_score": 86,
+        "demand_base_score": 47,
+        "gap_score": 59,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 11,546 vehicles; 13 relevant businesses; 1 tea / boba listings; 1,843 reviews per listing."
+      },
+      {
+        "name": "Alvernon Way",
+        "total_listings": 2,
+        "total_reviews": 2228,
+        "reviews_per_listing": 1114,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 1,
           "juice": 0,
           "tea": 0,
           "breakfast": 1
@@ -1595,22 +1648,62 @@
         "category": "tea",
         "category_supply": 0,
         "white_space_score": 100,
-        "demand_base_score": 42,
-        "gap_score": 59,
-        "confidence_score": 88,
-        "rationale": "Peak-count proxy 12,489 vehicles; 3 relevant businesses; 0 tea / boba listings; 564 reviews per listing."
+        "demand_base_score": 38,
+        "gap_score": 57,
+        "confidence_score": 63,
+        "rationale": "No official peak-count proxy; 2 relevant businesses; 0 tea / boba listings; 1,114 reviews per listing."
+      },
+      {
+        "name": "Sixth Avenue",
+        "total_listings": 5,
+        "total_reviews": 2061,
+        "reviews_per_listing": 412.2,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 2,
+          "juice": 1,
+          "tea": 0,
+          "breakfast": 2
+        },
+        "category": "tea",
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 39,
+        "gap_score": 57,
+        "confidence_score": 75,
+        "rationale": "No official peak-count proxy; 5 relevant businesses; 0 tea / boba listings; 412 reviews per listing."
+      },
+      {
+        "name": "Speedway Boulevard",
+        "total_listings": 16,
+        "total_reviews": 10053,
+        "reviews_per_listing": 628.3125,
+        "traffic_peak_proxy": 12538.166666666666,
+        "category_counts": {
+          "coffee": 5,
+          "juice": 1,
+          "tea": 5,
+          "breakfast": 5
+        },
+        "category": "tea",
+        "category_supply": 5,
+        "white_space_score": 29,
+        "demand_base_score": 67,
+        "gap_score": 56,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,538 vehicles; 16 relevant businesses; 5 tea / boba listings; 628 reviews per listing."
       },
       {
         "name": "Broadway Boulevard",
-        "total_listings": 34,
-        "total_reviews": 31549,
-        "reviews_per_listing": 927.9117647058823,
+        "total_listings": 32,
+        "total_reviews": 32699,
+        "reviews_per_listing": 1021.84375,
         "traffic_peak_proxy": null,
         "category_counts": {
-          "coffee": 14,
+          "coffee": 9,
           "juice": 4,
           "tea": 7,
-          "breakfast": 9
+          "breakfast": 12
         },
         "category": "tea",
         "category_supply": 7,
@@ -1618,189 +1711,149 @@
         "demand_base_score": 78,
         "gap_score": 55,
         "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 34 relevant businesses; 7 tea / boba listings; 928 reviews per listing."
-      },
-      {
-        "name": "Irvington Road",
-        "total_listings": 5,
-        "total_reviews": 3286,
-        "reviews_per_listing": 657.2,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 2
-        },
-        "category": "tea",
-        "category_supply": 1,
-        "white_space_score": 86,
-        "demand_base_score": 41,
-        "gap_score": 55,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 5 relevant businesses; 1 tea / boba listings; 657 reviews per listing."
-      },
-      {
-        "name": "Tanque Verde Road",
-        "total_listings": 16,
-        "total_reviews": 9415,
-        "reviews_per_listing": 588.4375,
-        "traffic_peak_proxy": 11428,
-        "category_counts": {
-          "coffee": 12,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 3
-        },
-        "category": "tea",
-        "category_supply": 1,
-        "white_space_score": 86,
-        "demand_base_score": 38,
-        "gap_score": 52,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 11,428 vehicles; 16 relevant businesses; 1 tea / boba listings; 588 reviews per listing."
-      },
-      {
-        "name": "Houghton Road",
-        "total_listings": 7,
-        "total_reviews": 1956,
-        "reviews_per_listing": 279.42857142857144,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 2,
-          "tea": 1,
-          "breakfast": 2
-        },
-        "category": "tea",
-        "category_supply": 1,
-        "white_space_score": 86,
-        "demand_base_score": 38,
-        "gap_score": 52,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 7 relevant businesses; 1 tea / boba listings; 279 reviews per listing."
-      },
-      {
-        "name": "Valencia Road",
-        "total_listings": 12,
-        "total_reviews": 16223,
-        "reviews_per_listing": 1351.9166666666667,
-        "traffic_peak_proxy": 11264,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 2,
-          "tea": 1,
-          "breakfast": 7
-        },
-        "category": "tea",
-        "category_supply": 1,
-        "white_space_score": 86,
-        "demand_base_score": 36,
-        "gap_score": 51,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 11,264 vehicles; 12 relevant businesses; 1 tea / boba listings; 1,352 reviews per listing."
-      },
-      {
-        "name": "Speedway Boulevard",
-        "total_listings": 12,
-        "total_reviews": 7423,
-        "reviews_per_listing": 618.5833333333334,
-        "traffic_peak_proxy": 12538.166666666666,
-        "category_counts": {
-          "coffee": 4,
-          "juice": 0,
-          "tea": 5,
-          "breakfast": 3
-        },
-        "category": "tea",
-        "category_supply": 5,
-        "white_space_score": 29,
-        "demand_base_score": 61,
-        "gap_score": 51,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,538 vehicles; 12 relevant businesses; 5 tea / boba listings; 619 reviews per listing."
+        "rationale": "No official peak-count proxy; 32 relevant businesses; 7 tea / boba listings; 1,022 reviews per listing."
       }
     ],
     "breakfast": [
       {
         "name": "Golf Links Road",
-        "total_listings": 4,
-        "total_reviews": 1578,
-        "reviews_per_listing": 394.5,
+        "total_listings": 10,
+        "total_reviews": 5819,
+        "reviews_per_listing": 581.9,
         "traffic_peak_proxy": 13075.5,
         "category_counts": {
-          "coffee": 2,
+          "coffee": 5,
+          "juice": 0,
+          "tea": 1,
+          "breakfast": 4
+        },
+        "category": "breakfast",
+        "category_supply": 4,
+        "white_space_score": 67,
+        "demand_base_score": 72,
+        "gap_score": 71,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 13,076 vehicles; 10 relevant businesses; 4 fast breakfast listings; 582 reviews per listing."
+      },
+      {
+        "name": "Campbell Avenue",
+        "total_listings": 18,
+        "total_reviews": 9783,
+        "reviews_per_listing": 543.5,
+        "traffic_peak_proxy": 12652,
+        "category_counts": {
+          "coffee": 6,
+          "juice": 4,
+          "tea": 2,
+          "breakfast": 6
+        },
+        "category": "breakfast",
+        "category_supply": 6,
+        "white_space_score": 50,
+        "demand_base_score": 71,
+        "gap_score": 65,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,652 vehicles; 18 relevant businesses; 6 fast breakfast listings; 544 reviews per listing."
+      },
+      {
+        "name": "Speedway Boulevard",
+        "total_listings": 16,
+        "total_reviews": 10053,
+        "reviews_per_listing": 628.3125,
+        "traffic_peak_proxy": 12538.166666666666,
+        "category_counts": {
+          "coffee": 5,
           "juice": 1,
+          "tea": 5,
+          "breakfast": 5
+        },
+        "category": "breakfast",
+        "category_supply": 5,
+        "white_space_score": 58,
+        "demand_base_score": 67,
+        "gap_score": 64,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,538 vehicles; 16 relevant businesses; 5 fast breakfast listings; 628 reviews per listing."
+      },
+      {
+        "name": "22nd Street",
+        "total_listings": 13,
+        "total_reviews": 12917,
+        "reviews_per_listing": 993.6153846153846,
+        "traffic_peak_proxy": 12271,
+        "category_counts": {
+          "coffee": 6,
+          "juice": 2,
+          "tea": 0,
+          "breakfast": 5
+        },
+        "category": "breakfast",
+        "category_supply": 5,
+        "white_space_score": 58,
+        "demand_base_score": 61,
+        "gap_score": 60,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,271 vehicles; 13 relevant businesses; 5 fast breakfast listings; 994 reviews per listing."
+      },
+      {
+        "name": "Oracle Road",
+        "total_listings": 8,
+        "total_reviews": 14643,
+        "reviews_per_listing": 1830.375,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 1,
+          "juice": 1,
+          "tea": 2,
+          "breakfast": 4
+        },
+        "category": "breakfast",
+        "category_supply": 4,
+        "white_space_score": 67,
+        "demand_base_score": 56,
+        "gap_score": 59,
+        "confidence_score": 75,
+        "rationale": "No official peak-count proxy; 8 relevant businesses; 4 fast breakfast listings; 1,830 reviews per listing."
+      },
+      {
+        "name": "Wilmot Road",
+        "total_listings": 6,
+        "total_reviews": 4770,
+        "reviews_per_listing": 795,
+        "traffic_peak_proxy": 12739.75,
+        "category_counts": {
+          "coffee": 0,
+          "juice": 1,
+          "tea": 0,
+          "breakfast": 5
+        },
+        "category": "breakfast",
+        "category_supply": 5,
+        "white_space_score": 58,
+        "demand_base_score": 60,
+        "gap_score": 59,
+        "confidence_score": 100,
+        "rationale": "Peak-count proxy 12,740 vehicles; 6 relevant businesses; 5 fast breakfast listings; 795 reviews per listing."
+      },
+      {
+        "name": "Irvington Road",
+        "total_listings": 7,
+        "total_reviews": 2028,
+        "reviews_per_listing": 289.7142857142857,
+        "traffic_peak_proxy": null,
+        "category_counts": {
+          "coffee": 6,
+          "juice": 0,
           "tea": 1,
           "breakfast": 0
         },
         "category": "breakfast",
         "category_supply": 0,
         "white_space_score": 100,
-        "demand_base_score": 57,
-        "gap_score": 70,
-        "confidence_score": 88,
-        "rationale": "Peak-count proxy 13,076 vehicles; 4 relevant businesses; 0 fast breakfast listings; 395 reviews per listing."
-      },
-      {
-        "name": "Campbell Avenue",
-        "total_listings": 13,
-        "total_reviews": 9118,
-        "reviews_per_listing": 701.3846153846154,
-        "traffic_peak_proxy": 12652,
-        "category_counts": {
-          "coffee": 5,
-          "juice": 3,
-          "tea": 1,
-          "breakfast": 4
-        },
-        "category": "breakfast",
-        "category_supply": 4,
-        "white_space_score": 56,
-        "demand_base_score": 66,
-        "gap_score": 63,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,652 vehicles; 13 relevant businesses; 4 fast breakfast listings; 701 reviews per listing."
-      },
-      {
-        "name": "Speedway Boulevard",
-        "total_listings": 12,
-        "total_reviews": 7423,
-        "reviews_per_listing": 618.5833333333334,
-        "traffic_peak_proxy": 12538.166666666666,
-        "category_counts": {
-          "coffee": 4,
-          "juice": 0,
-          "tea": 5,
-          "breakfast": 3
-        },
-        "category": "breakfast",
-        "category_supply": 3,
-        "white_space_score": 67,
-        "demand_base_score": 61,
-        "gap_score": 63,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,538 vehicles; 12 relevant businesses; 3 fast breakfast listings; 619 reviews per listing."
-      },
-      {
-        "name": "Wilmot Road",
-        "total_listings": 7,
-        "total_reviews": 4970,
-        "reviews_per_listing": 710,
-        "traffic_peak_proxy": 12739.75,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 4
-        },
-        "category": "breakfast",
-        "category_supply": 4,
-        "white_space_score": 56,
-        "demand_base_score": 60,
-        "gap_score": 59,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 12,740 vehicles; 7 relevant businesses; 4 fast breakfast listings; 710 reviews per listing."
+        "demand_base_score": 40,
+        "gap_score": 58,
+        "confidence_score": 75,
+        "rationale": "No official peak-count proxy; 7 relevant businesses; 0 fast breakfast listings; 290 reviews per listing."
       },
       {
         "name": "Kolb Road",
@@ -1809,158 +1862,98 @@
         "reviews_per_listing": 564.3333333333334,
         "traffic_peak_proxy": 12488.625,
         "category_counts": {
-          "coffee": 2,
+          "coffee": 1,
           "juice": 0,
           "tea": 0,
-          "breakfast": 1
+          "breakfast": 2
         },
         "category": "breakfast",
-        "category_supply": 1,
-        "white_space_score": 89,
-        "demand_base_score": 42,
+        "category_supply": 2,
+        "white_space_score": 83,
+        "demand_base_score": 44,
         "gap_score": 56,
         "confidence_score": 88,
-        "rationale": "Peak-count proxy 12,489 vehicles; 3 relevant businesses; 1 fast breakfast listings; 564 reviews per listing."
+        "rationale": "Peak-count proxy 12,489 vehicles; 3 relevant businesses; 2 fast breakfast listings; 564 reviews per listing."
       },
       {
         "name": "Broadway Boulevard",
-        "total_listings": 34,
-        "total_reviews": 31549,
-        "reviews_per_listing": 927.9117647058823,
+        "total_listings": 32,
+        "total_reviews": 32699,
+        "reviews_per_listing": 1021.84375,
         "traffic_peak_proxy": null,
         "category_counts": {
-          "coffee": 14,
+          "coffee": 9,
           "juice": 4,
           "tea": 7,
-          "breakfast": 9
+          "breakfast": 12
         },
         "category": "breakfast",
-        "category_supply": 9,
+        "category_supply": 12,
         "white_space_score": 0,
         "demand_base_score": 78,
         "gap_score": 55,
         "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 34 relevant businesses; 9 fast breakfast listings; 928 reviews per listing."
-      },
-      {
-        "name": "Sixth Avenue",
-        "total_listings": 6,
-        "total_reviews": 5120,
-        "reviews_per_listing": 853.3333333333334,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 1,
-          "tea": 0,
-          "breakfast": 3
-        },
-        "category": "breakfast",
-        "category_supply": 3,
-        "white_space_score": 67,
-        "demand_base_score": 45,
-        "gap_score": 52,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 6 relevant businesses; 3 fast breakfast listings; 853 reviews per listing."
-      },
-      {
-        "name": "Irvington Road",
-        "total_listings": 5,
-        "total_reviews": 3286,
-        "reviews_per_listing": 657.2,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 2,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 2
-        },
-        "category": "breakfast",
-        "category_supply": 2,
-        "white_space_score": 78,
-        "demand_base_score": 41,
-        "gap_score": 52,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 5 relevant businesses; 2 fast breakfast listings; 657 reviews per listing."
-      },
-      {
-        "name": "Stone Avenue",
-        "total_listings": 5,
-        "total_reviews": 1449,
-        "reviews_per_listing": 289.8,
-        "traffic_peak_proxy": null,
-        "category_counts": {
-          "coffee": 3,
-          "juice": 0,
-          "tea": 1,
-          "breakfast": 1
-        },
-        "category": "breakfast",
-        "category_supply": 1,
-        "white_space_score": 89,
-        "demand_base_score": 34,
-        "gap_score": 51,
-        "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 5 relevant businesses; 1 fast breakfast listings; 290 reviews per listing."
+        "rationale": "No official peak-count proxy; 32 relevant businesses; 12 fast breakfast listings; 1,022 reviews per listing."
       },
       {
         "name": "Houghton Road",
-        "total_listings": 7,
-        "total_reviews": 1956,
-        "reviews_per_listing": 279.42857142857144,
+        "total_listings": 8,
+        "total_reviews": 2696,
+        "reviews_per_listing": 337,
         "traffic_peak_proxy": null,
         "category_counts": {
-          "coffee": 2,
+          "coffee": 4,
           "juice": 2,
-          "tea": 1,
+          "tea": 0,
           "breakfast": 2
         },
         "category": "breakfast",
         "category_supply": 2,
-        "white_space_score": 78,
-        "demand_base_score": 38,
-        "gap_score": 50,
+        "white_space_score": 83,
+        "demand_base_score": 43,
+        "gap_score": 55,
         "confidence_score": 75,
-        "rationale": "No official peak-count proxy; 7 relevant businesses; 2 fast breakfast listings; 279 reviews per listing."
+        "rationale": "No official peak-count proxy; 8 relevant businesses; 2 fast breakfast listings; 337 reviews per listing."
       },
       {
-        "name": "First Avenue",
-        "total_listings": 3,
-        "total_reviews": 1373,
-        "reviews_per_listing": 457.6666666666667,
+        "name": "Alvernon Way",
+        "total_listings": 2,
+        "total_reviews": 2228,
+        "reviews_per_listing": 1114,
         "traffic_peak_proxy": null,
         "category_counts": {
-          "coffee": 0,
+          "coffee": 1,
           "juice": 0,
-          "tea": 2,
+          "tea": 0,
           "breakfast": 1
         },
         "category": "breakfast",
         "category_supply": 1,
-        "white_space_score": 89,
-        "demand_base_score": 32,
-        "gap_score": 49,
+        "white_space_score": 92,
+        "demand_base_score": 38,
+        "gap_score": 54,
         "confidence_score": 63,
-        "rationale": "No official peak-count proxy; 3 relevant businesses; 1 fast breakfast listings; 458 reviews per listing."
+        "rationale": "No official peak-count proxy; 2 relevant businesses; 1 fast breakfast listings; 1,114 reviews per listing."
       },
       {
-        "name": "Grant Road",
-        "total_listings": 9,
-        "total_reviews": 7758,
-        "reviews_per_listing": 862,
-        "traffic_peak_proxy": 11546.166666666666,
+        "name": "Stone Avenue",
+        "total_listings": 3,
+        "total_reviews": 1278,
+        "reviews_per_listing": 426,
+        "traffic_peak_proxy": null,
         "category_counts": {
           "coffee": 3,
-          "juice": 3,
-          "tea": 1,
-          "breakfast": 2
+          "juice": 0,
+          "tea": 0,
+          "breakfast": 0
         },
         "category": "breakfast",
-        "category_supply": 2,
-        "white_space_score": 78,
-        "demand_base_score": 35,
-        "gap_score": 48,
-        "confidence_score": 100,
-        "rationale": "Peak-count proxy 11,546 vehicles; 9 relevant businesses; 2 fast breakfast listings; 862 reviews per listing."
+        "category_supply": 0,
+        "white_space_score": 100,
+        "demand_base_score": 34,
+        "gap_score": 54,
+        "confidence_score": 63,
+        "rationale": "No official peak-count proxy; 3 relevant businesses; 0 fast breakfast listings; 426 reviews per listing."
       }
     ]
   },
@@ -2052,16 +2045,40 @@
   ],
   "top_business_signals": [
     {
+      "id": "ChIJlZqYIzFv1oYRZiU1UPeKAaU",
+      "name": "AMELIAS MEXICAN KITCHEN",
+      "address": "5553 E Grant Rd, Tucson, AZ 85712",
+      "category": "breakfast",
+      "rating": 4.7,
+      "reviews_count": 4657,
+      "corridor": "Grant Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AMELIAS%20MEXICAN%20KITCHEN&query_place_id=ChIJlZqYIzFv1oYRZiU1UPeKAaU",
+      "website": "https://ameliastucson.com/east-grant-rd?utm_source=google",
+      "performance_proxy": 100
+    },
+    {
+      "id": "ChIJ6Tc4mb9x1oYR0wq_JENWwgc",
+      "name": "Bobo's Restaurant",
+      "address": "2938 E Grant Rd, Tucson, AZ 85716",
+      "category": "breakfast",
+      "rating": 4.7,
+      "reviews_count": 3374,
+      "corridor": "Grant Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bobo's%20Restaurant&query_place_id=ChIJ6Tc4mb9x1oYR0wq_JENWwgc",
+      "website": "",
+      "performance_proxy": 95
+    },
+    {
       "id": "ChIJH8_SiW1v1oYR0eFY3CNP5MY",
       "name": "Baja Cafe on Broadway",
       "address": "7002 E Broadway Blvd, Tucson, AZ 85710",
       "category": "breakfast",
       "rating": 4.7,
-      "reviews_count": 3184,
+      "reviews_count": 3187,
       "corridor": "Broadway Boulevard",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Baja%20Cafe%20on%20Broadway&query_place_id=ChIJH8_SiW1v1oYR0eFY3CNP5MY",
       "website": "https://www.bajacafetucson.com/",
-      "performance_proxy": 100
+      "performance_proxy": 94
     },
     {
       "id": "ChIJq0eeTKJv1oYRtH_vETLrPLM",
@@ -2069,35 +2086,23 @@
       "address": "6095 E Broadway Blvd, Tucson, AZ 85711",
       "category": "breakfast",
       "rating": 4.4,
-      "reviews_count": 4955,
+      "reviews_count": 4966,
       "corridor": "Broadway Boulevard",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Black%20Bear%20Diner%20Tucson&query_place_id=ChIJq0eeTKJv1oYRtH_vETLrPLM",
       "website": "https://blackbeardiner.com/location/tucson/",
-      "performance_proxy": 98
+      "performance_proxy": 93
     },
     {
-      "id": "ChIJGSZ5iBl71oYROhujRFoCizE",
+      "id": "ChIJ_bnSfJdz1oYR6I-QVpQkFA0",
       "name": "Denny's Restaurant",
-      "address": "2630 E Valencia Rd, Tucson, AZ 85706",
+      "address": "5000 N Oracle Rd, Tucson, AZ 85704",
       "category": "breakfast",
       "rating": 4.3,
-      "reviews_count": 5038,
-      "corridor": "Valencia Road",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Denny's%20Restaurant&query_place_id=ChIJGSZ5iBl71oYROhujRFoCizE",
-      "website": "https://locations.dennys.com/az/tucson/246614?utm_source=G&utm_medium=organic&utm_campaign=DAC",
-      "performance_proxy": 96
-    },
-    {
-      "id": "ChIJaYeGr_5u1oYR_919Y0sDfEg",
-      "name": "Chick-fil-A",
-      "address": "6675 E Grant Rd, Tucson, AZ 85715",
-      "category": "breakfast",
-      "rating": 4.5,
-      "reviews_count": 3390,
-      "corridor": "Grant Road",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chick-fil-A&query_place_id=ChIJaYeGr_5u1oYR_919Y0sDfEg",
-      "website": "https://www.chick-fil-a.com/locations/az/tanque-verde?utm_source=google&utm_medium=gmb",
-      "performance_proxy": 96
+      "reviews_count": 5836,
+      "corridor": "Oracle Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Denny's%20Restaurant&query_place_id=ChIJ_bnSfJdz1oYR6I-QVpQkFA0",
+      "website": "https://locations.dennys.com/az/tucson/246915?utm_source=G&utm_medium=organic&utm_campaign=DAC",
+      "performance_proxy": 92
     },
     {
       "id": "ChIJca53Fxtx1oYRuDrQ-8pkYSU",
@@ -2105,35 +2110,23 @@
       "address": "444 E University Blvd, Tucson, AZ 85705",
       "category": "breakfast",
       "rating": 4.7,
-      "reviews_count": 2446,
+      "reviews_count": 2448,
       "corridor": null,
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Time%20Market&query_place_id=ChIJca53Fxtx1oYRuDrQ-8pkYSU",
       "website": "http://www.timemarket.xyz/",
-      "performance_proxy": 96
+      "performance_proxy": 90
     },
     {
-      "id": "ChIJq4T07Sp61oYRh7pRpUMuqag",
-      "name": "Denny's Restaurant",
-      "address": "1510 W Valencia Rd, Tucson, AZ 85706",
+      "id": "ChIJ_aUv5Zlz1oYR0sz9H3iakQs",
+      "name": "First Watch",
+      "address": "5055 N Oracle Rd, Tucson, AZ 85704",
       "category": "breakfast",
       "rating": 4.5,
-      "reviews_count": 3264,
-      "corridor": "Valencia Road",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Denny's%20Restaurant&query_place_id=ChIJq4T07Sp61oYRh7pRpUMuqag",
-      "website": "https://locations.dennys.com/az/tucson/247249?utm_source=G&utm_medium=organic&utm_campaign=DAC",
-      "performance_proxy": 95
-    },
-    {
-      "id": "ChIJR0MSLj561oYRch15lacFNt0",
-      "name": "La Estrella Bakery Inc.",
-      "address": "5266 S 12th Ave, Tucson, AZ 85706",
-      "category": "breakfast",
-      "rating": 4.8,
-      "reviews_count": 1814,
-      "corridor": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Estrella%20Bakery%20Inc.&query_place_id=ChIJR0MSLj561oYRch15lacFNt0",
-      "website": "http://www.laestrellabakeryincaz.com/",
-      "performance_proxy": 94
+      "reviews_count": 3078,
+      "corridor": "Oracle Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=First%20Watch&query_place_id=ChIJ_aUv5Zlz1oYR0sz9H3iakQs",
+      "website": "https://www.firstwatch.com/locations/fiesta/?utm_source=gbp-listing&utm_medium=organic&utm_campaign=gbp-listing&utm_content=fiesta",
+      "performance_proxy": 89
     },
     {
       "id": "ChIJZaZqgIRx1oYR_J-UlnujlNc",
@@ -2141,11 +2134,11 @@
       "address": "2660 N Campbell Ave, Tucson, AZ 85719",
       "category": "breakfast",
       "rating": 4.5,
-      "reviews_count": 2875,
+      "reviews_count": 2877,
       "corridor": "Campbell Avenue",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Prep%20%26%20Pastry&query_place_id=ChIJZaZqgIRx1oYR_J-UlnujlNc",
       "website": "https://www.prepandpastry.com/tucson-central",
-      "performance_proxy": 93
+      "performance_proxy": 88
     },
     {
       "id": "ChIJ467vQOJw1oYRKHI-zuxsemo",
@@ -2153,35 +2146,119 @@
       "address": "311 E Congress St #1811, Tucson, AZ 85701",
       "category": "coffee",
       "rating": 4.6,
-      "reviews_count": 2398,
+      "reviews_count": 2400,
       "corridor": null,
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cup%20Cafe&query_place_id=ChIJ467vQOJw1oYRKHI-zuxsemo",
       "website": "https://hotelcongress.com/family/the-cup/",
-      "performance_proxy": 93
+      "performance_proxy": 88
     },
     {
-      "id": "ChIJfR3LyWFx1oYRDkvzMDtry2I",
-      "name": "Amy's Donuts",
-      "address": "101 E Fort Lowell Rd, Tucson, AZ 85705",
-      "category": "breakfast",
-      "rating": 4.5,
-      "reviews_count": 2674,
+      "id": "ChIJ0__JotBx1oYRrp9IcUqNq7k",
+      "name": "Frank's Restaurant-Tucson",
+      "address": "3843 E Pima St, Tucson, AZ 85716",
+      "category": "coffee",
+      "rating": 4.7,
+      "reviews_count": 2030,
       "corridor": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Amy's%20Donuts&query_place_id=ChIJfR3LyWFx1oYRDkvzMDtry2I",
-      "website": "http://www.amysdonuts.com/",
-      "performance_proxy": 92
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Frank's%20Restaurant-Tucson&query_place_id=ChIJ0__JotBx1oYRrp9IcUqNq7k",
+      "website": "https://www.franksrestaurant.com/",
+      "performance_proxy": 88
+    },
+    {
+      "id": "ChIJR0MSLj561oYRch15lacFNt0",
+      "name": "La Estrella Bakery Inc.",
+      "address": "5266 S 12th Ave, Tucson, AZ 85706",
+      "category": "breakfast",
+      "rating": 4.8,
+      "reviews_count": 1815,
+      "corridor": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Estrella%20Bakery%20Inc.&query_place_id=ChIJR0MSLj561oYRch15lacFNt0",
+      "website": "http://www.laestrellabakeryincaz.com/",
+      "performance_proxy": 88
+    },
+    {
+      "id": "ChIJZVg_2CRx1oYRaevIu77I-rM",
+      "name": "Denny's Restaurant",
+      "address": "555 N Freeway, Tucson, AZ 85745",
+      "category": "breakfast",
+      "rating": 4.2,
+      "reviews_count": 4846,
+      "corridor": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Denny's%20Restaurant&query_place_id=ChIJZVg_2CRx1oYRaevIu77I-rM",
+      "website": "https://locations.dennys.com/az/tucson/246913?utm_source=G&utm_medium=organic&utm_campaign=DAC",
+      "performance_proxy": 87
     },
     {
       "id": "ChIJKX9tJnZv1oYRZY0pa8pnliM",
       "name": "Dutch Bros Coffee",
       "address": "120 S Wilmot Rd, Tucson, AZ 85711",
-      "category": "coffee",
+      "category": "juice",
       "rating": 4.6,
-      "reviews_count": 2123,
+      "reviews_count": 2126,
       "corridor": "Wilmot Road",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dutch%20Bros%20Coffee&query_place_id=ChIJKX9tJnZv1oYRZY0pa8pnliM",
       "website": "https://www.dutchbros.com/locations/az/tucson/120-s-wilmot-rd.?y_source=1_MTUyMjgyNDctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "performance_proxy": 91
+      "performance_proxy": 86
+    },
+    {
+      "id": "ChIJ_YaVGttv1oYRS6TlQCdqud8",
+      "name": "The Hungry Fox Restaurant & Country Store",
+      "address": "4637 E Broadway Blvd, Tucson, AZ 85711",
+      "category": "breakfast",
+      "rating": 4.6,
+      "reviews_count": 2119,
+      "corridor": "Broadway Boulevard",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Hungry%20Fox%20Restaurant%20%26%20Country%20Store&query_place_id=ChIJ_YaVGttv1oYRS6TlQCdqud8",
+      "website": "http://www.thehungryfoxrestaurant.com/",
+      "performance_proxy": 86
+    },
+    {
+      "id": "ChIJlRtOm01x1oYRcPo_QnGfJd8",
+      "name": "Waffle House",
+      "address": "1380 W Grant Rd, Tucson, AZ 85705",
+      "category": "breakfast",
+      "rating": 4.4,
+      "reviews_count": 2846,
+      "corridor": "Grant Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Waffle%20House&query_place_id=ChIJlRtOm01x1oYRcPo_QnGfJd8",
+      "website": "https://www.wafflehouse.com/?olonwp=JjBtp_vMLk25gkYh_bnoiQ",
+      "performance_proxy": 85
+    },
+    {
+      "id": "ChIJ_Ya-Vq121oYRiPUMn_mm1iY",
+      "name": "IHOP",
+      "address": "1500 W Grant Rd, Tucson, AZ 85745",
+      "category": "breakfast",
+      "rating": 4.2,
+      "reviews_count": 3759,
+      "corridor": "Grant Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=IHOP&query_place_id=ChIJ_Ya-Vq121oYRiPUMn_mm1iY",
+      "website": "https://restaurants.ihop.com/en-us/az/tucson/breakfast-1500-w-grant-rd-1517?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=1517&utm_content=website",
+      "performance_proxy": 84
+    },
+    {
+      "id": "ChIJeTM3-Wxv1oYR9yxZzVm0t3A",
+      "name": "The Oink Cafe",
+      "address": "7131 E Broadway Blvd, Tucson, AZ 85710",
+      "category": "breakfast",
+      "rating": 4.3,
+      "reviews_count": 3260,
+      "corridor": "Broadway Boulevard",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Oink%20Cafe&query_place_id=ChIJeTM3-Wxv1oYR9yxZzVm0t3A",
+      "website": "https://oinkcafe.com/?utm_source=google",
+      "performance_proxy": 84
+    },
+    {
+      "id": "ChIJDUtJt7lx1oYRi7jhm_LP_Q4",
+      "name": "Locale Neighborhood Italian Restaurant",
+      "address": "60 N Alvernon Way, Tucson, AZ 85711",
+      "category": "breakfast",
+      "rating": 4.5,
+      "reviews_count": 2174,
+      "corridor": "Alvernon Way",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Locale%20Neighborhood%20Italian%20Restaurant&query_place_id=ChIJDUtJt7lx1oYRi7jhm_LP_Q4",
+      "website": "https://www.localetucson.com/",
+      "performance_proxy": 84
     },
     {
       "id": "ChIJ__WTFBpv1oYRE8I--jU9Hy4",
@@ -2189,11 +2266,11 @@
       "address": "7189 E Speedway Blvd #102, Tucson, AZ 85710",
       "category": "breakfast",
       "rating": 4.5,
-      "reviews_count": 2136,
+      "reviews_count": 2139,
       "corridor": "Speedway Boulevard",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=First%20Watch&query_place_id=ChIJ__WTFBpv1oYRE8I--jU9Hy4",
       "website": "https://www.firstwatch.com/locations/speedway/?utm_source=gbp-listing&utm_medium=organic&utm_campaign=gbp-listing&utm_content=speedway",
-      "performance_proxy": 89
+      "performance_proxy": 84
     },
     {
       "id": "ChIJQUP_GCBx1oYRbu7iSqu5ztE",
@@ -2201,23 +2278,11 @@
       "address": "150 N Main Ave, Tucson, AZ 85701",
       "category": "coffee",
       "rating": 4.7,
-      "reviews_count": 1542,
+      "reviews_count": 1548,
       "corridor": null,
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20%C3%A0%20la%20C'Art&query_place_id=ChIJQUP_GCBx1oYRbu7iSqu5ztE",
       "website": "http://www.cafealacarttucson.com/",
-      "performance_proxy": 89
-    },
-    {
-      "id": "ChIJvzaGkhl71oYRVBq5lsd1C2I",
-      "name": "Jerry Bob's Restaurant",
-      "address": "2680 E Valencia Rd, Tucson, AZ 85756",
-      "category": "breakfast",
-      "rating": 4.5,
-      "reviews_count": 2006,
-      "corridor": "Valencia Road",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jerry%20Bob's%20Restaurant&query_place_id=ChIJvzaGkhl71oYRVBq5lsd1C2I",
-      "website": "https://jerrybobs.wordpress.com/",
-      "performance_proxy": 88
+      "performance_proxy": 84
     },
     {
       "id": "ChIJranGZb9v1oYR3eWub9yPaQk",
@@ -2225,11 +2290,23 @@
       "address": "5350 E Broadway Blvd #103, Tucson, AZ 85711",
       "category": "breakfast",
       "rating": 4.6,
-      "reviews_count": 1720,
+      "reviews_count": 1727,
       "corridor": "Broadway Boulevard",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=First%20Watch&query_place_id=ChIJranGZb9v1oYR3eWub9yPaQk",
       "website": "https://www.firstwatch.com/locations/williams/?utm_source=gbp-listing&utm_medium=organic&utm_campaign=gbp-listing&utm_content=williams",
-      "performance_proxy": 88
+      "performance_proxy": 83
+    },
+    {
+      "id": "ChIJK3mDyOtz1oYRpo9SvKx5vM0",
+      "name": "IHOP",
+      "address": "4187 N Oracle Rd, Tucson, AZ 85705",
+      "category": "breakfast",
+      "rating": 4.1,
+      "reviews_count": 3885,
+      "corridor": "Oracle Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=IHOP&query_place_id=ChIJK3mDyOtz1oYRpo9SvKx5vM0",
+      "website": "https://restaurants.ihop.com/en-us/az/tucson/breakfast-4187-n-oracle-rd-1530?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=1530&utm_content=website",
+      "performance_proxy": 82
     },
     {
       "id": "ChIJkcxSkYRx1oYRWXCGGoYHU40",
@@ -2237,35 +2314,35 @@
       "address": "3026 N Campbell Ave, Tucson, AZ 85719",
       "category": "breakfast",
       "rating": 4.5,
-      "reviews_count": 1895,
+      "reviews_count": 1898,
       "corridor": "Campbell Avenue",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beyond%20Bread&query_place_id=ChIJkcxSkYRx1oYRWXCGGoYHU40",
       "website": "http://www.beyondbread.com/",
-      "performance_proxy": 87
+      "performance_proxy": 82
     },
     {
-      "id": "ChIJs--flgB71oYRWPARDg4vnaQ",
+      "id": "ChIJ91Txcalv1oYRtpVjznpKluQ",
+      "name": "Beyond Bread",
+      "address": "6260 E Speedway Blvd, Tucson, AZ 85712",
+      "category": "breakfast",
+      "rating": 4.5,
+      "reviews_count": 1846,
+      "corridor": "Speedway Boulevard",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beyond%20Bread&query_place_id=ChIJ91Txcalv1oYRtpVjznpKluQ",
+      "website": "http://www.beyondbread.com/",
+      "performance_proxy": 82
+    },
+    {
+      "id": "ChIJI3alLTtu1oYRk0YX5legTIE",
       "name": "First Watch",
-      "address": "1080 W Irvington Rd Ste 180, Tucson, AZ 85714",
+      "address": "4775 E Grant Rd, Tucson, AZ 85712",
       "category": "breakfast",
       "rating": 4.6,
-      "reviews_count": 1633,
-      "corridor": "Irvington Road",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=First%20Watch&query_place_id=ChIJs--flgB71oYRWPARDg4vnaQ",
-      "website": "https://www.firstwatch.com/locations/south-tucson/?utm_source=gbp-listing&utm_medium=organic&utm_campaign=gbp-listing&utm_content=south-tucson",
-      "performance_proxy": 87
-    },
-    {
-      "id": "ChIJcyCJ_5tw1oYRsxfjZzpz_o0",
-      "name": "El Super",
-      "address": "3372 S 6th Ave, Tucson, AZ 85713",
-      "category": "breakfast",
-      "rating": 4.2,
-      "reviews_count": 3164,
-      "corridor": "Sixth Avenue",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=El%20Super&query_place_id=ChIJcyCJ_5tw1oYRsxfjZzpz_o0",
-      "website": "https://locations.elsupermarkets.com/az-tucson-010-000",
-      "performance_proxy": 86
+      "reviews_count": 1660,
+      "corridor": "Grant Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=First%20Watch&query_place_id=ChIJI3alLTtu1oYRk0YX5legTIE",
+      "website": "https://www.firstwatch.com/locations/crossroads/?utm_source=gbp-listing&utm_medium=organic&utm_campaign=gbp-listing&utm_content=crossroads",
+      "performance_proxy": 82
     },
     {
       "id": "ChIJQWg3tB5m1oYRR3gGMG8Q2F8",
@@ -2277,31 +2354,19 @@
       "corridor": "22nd Street",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Village%20Inn&query_place_id=ChIJQWg3tB5m1oYRR3gGMG8Q2F8",
       "website": "https://www.villageinn.com/tucson-az-22nd-and-harrison/",
-      "performance_proxy": 86
-    },
-    {
-      "id": "ChIJH8_SiW1v1oYREMDsN_qHSHc",
-      "name": "Biscuits Country Cafe",
-      "address": "7026 E Broadway Blvd, Tucson, AZ 85710",
-      "category": "coffee",
-      "rating": 4.5,
-      "reviews_count": 1762,
-      "corridor": "Broadway Boulevard",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biscuits%20Country%20Cafe&query_place_id=ChIJH8_SiW1v1oYREMDsN_qHSHc",
-      "website": "https://biscuitscountrycafe.com/?utm_source=google",
-      "performance_proxy": 86
+      "performance_proxy": 81
     },
     {
       "id": "ChIJn9qhnvhu1oYRTBHF2pmbUUA",
       "name": "Prep & Pastry",
       "address": "6450 E Grant Rd, Tucson, AZ 85715",
-      "category": "coffee",
+      "category": "breakfast",
       "rating": 4.5,
-      "reviews_count": 1744,
+      "reviews_count": 1743,
       "corridor": "Grant Road",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Prep%20%26%20Pastry&query_place_id=ChIJn9qhnvhu1oYRTBHF2pmbUUA",
       "website": "https://www.prepandpastry.com/tucson-east",
-      "performance_proxy": 86
+      "performance_proxy": 81
     },
     {
       "id": "ChIJMW6J79Rx1oYRKX1yxd21UA8",
@@ -2313,19 +2378,19 @@
       "corridor": "Speedway Boulevard",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Black%20Crown%20Coffee%20Company&query_place_id=ChIJMW6J79Rx1oYRKX1yxd21UA8",
       "website": "https://blackcrowncoffeecompany.shop/",
-      "performance_proxy": 86
+      "performance_proxy": 81
     },
     {
-      "id": "ChIJNyLYAXRv1oYRm4V8SZKHmyM",
-      "name": "Denny's Restaurant",
-      "address": "6484 E Broadway Blvd, Tucson, AZ 85710",
+      "id": "ChIJGVnEmDlu1oYRPyULHJlCF78",
+      "name": "IHOP",
+      "address": "5101 E Grant Rd, Tucson, AZ 85712",
       "category": "breakfast",
-      "rating": 4,
-      "reviews_count": 4170,
-      "corridor": "Broadway Boulevard",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Denny's%20Restaurant&query_place_id=ChIJNyLYAXRv1oYRm4V8SZKHmyM",
-      "website": "https://locations.dennys.com/az/tucson/246914?utm_source=G&utm_medium=organic&utm_campaign=DAC",
-      "performance_proxy": 85
+      "rating": 4.1,
+      "reviews_count": 3387,
+      "corridor": "Grant Road",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=IHOP&query_place_id=ChIJGVnEmDlu1oYRPyULHJlCF78",
+      "website": "https://restaurants.ihop.com/en-us/az/tucson/breakfast-5101-e-grant-rd-1514?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=1514&utm_content=website",
+      "performance_proxy": 80
     },
     {
       "id": "ChIJY6JDHuJv1oYRWzmfmFHr6uw",
@@ -2333,11 +2398,23 @@
       "address": "4231 E 22nd St, Tucson, AZ 85711",
       "category": "coffee",
       "rating": 4.6,
-      "reviews_count": 1391,
+      "reviews_count": 1392,
       "corridor": "22nd Street",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bread%20%26%20Butter%20Cafe&query_place_id=ChIJY6JDHuJv1oYRWzmfmFHr6uw",
       "website": "",
-      "performance_proxy": 85
+      "performance_proxy": 80
+    },
+    {
+      "id": "ChIJL8XnIzFx1oYRjD0p7WISehU",
+      "name": "Barista del Barrio",
+      "address": "1002 N Grande Ave, Tucson, AZ 85745",
+      "category": "coffee",
+      "rating": 4.7,
+      "reviews_count": 1171,
+      "corridor": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Barista%20del%20Barrio&query_place_id=ChIJL8XnIzFx1oYRjD0p7WISehU",
+      "website": "http://baristadelbarrio.square.site/",
+      "performance_proxy": 80
     },
     {
       "id": "ChIJi0TZIsZv1oYRbzVkPNVuQGo",
@@ -2349,7 +2426,7 @@
       "corridor": "Broadway Boulevard",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ni%20Hao%20Tea&query_place_id=ChIJi0TZIsZv1oYRbzVkPNVuQGo",
       "website": "http://nihaotea.square.site/",
-      "performance_proxy": 85
+      "performance_proxy": 80
     },
     {
       "id": "ChIJ3UgunUZv1oYR_a5fnm21Dp4",
@@ -2357,23 +2434,11 @@
       "address": "7945 E Broadway Blvd, Tucson, AZ 85710",
       "category": "breakfast",
       "rating": 4,
-      "reviews_count": 3992,
+      "reviews_count": 3994,
       "corridor": "Broadway Boulevard",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=IHOP&query_place_id=ChIJ3UgunUZv1oYR_a5fnm21Dp4",
       "website": "https://restaurants.ihop.com/en-us/az/tucson/breakfast-7945-e-broadway-blvd-1515?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=1515&utm_content=website",
-      "performance_proxy": 84
-    },
-    {
-      "id": "ChIJL8XnIzFx1oYRjD0p7WISehU",
-      "name": "Barista del Barrio",
-      "address": "1002 N Grande Ave, Tucson, AZ 85745",
-      "category": "coffee",
-      "rating": 4.7,
-      "reviews_count": 1172,
-      "corridor": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Barista%20del%20Barrio&query_place_id=ChIJL8XnIzFx1oYRjD0p7WISehU",
-      "website": "http://baristadelbarrio.square.site/",
-      "performance_proxy": 84
+      "performance_proxy": 79
     },
     {
       "id": "ChIJVVVp5UZv1oYRwY57uc2w0JA",
@@ -2381,11 +2446,47 @@
       "address": "210 N Pantano Rd, Tucson, AZ 85710",
       "category": "breakfast",
       "rating": 4.5,
-      "reviews_count": 1509,
+      "reviews_count": 1511,
       "corridor": null,
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Salsa%20Verde%20Restaurant&query_place_id=ChIJVVVp5UZv1oYRwY57uc2w0JA",
       "website": "http://www.salsaverdemx.com/",
-      "performance_proxy": 83
+      "performance_proxy": 79
+    },
+    {
+      "id": "ChIJz3gs1_pz1oYRgv5t3MX5JT8",
+      "name": "Cappy's Breakfast Cafe",
+      "address": "917 W Prince Rd, Tucson, AZ 85705",
+      "category": "breakfast",
+      "rating": 4.6,
+      "reviews_count": 1279,
+      "corridor": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cappy's%20Breakfast%20Cafe&query_place_id=ChIJz3gs1_pz1oYRgv5t3MX5JT8",
+      "website": "https://rebrand.ly/cappy-cafe",
+      "performance_proxy": 79
+    },
+    {
+      "id": "ChIJWTgbxNtv1oYRnjQokqyv-XM",
+      "name": "Crave Coffee Bar",
+      "address": "4530 E Broadway Blvd, Tucson, AZ 85711",
+      "category": "coffee",
+      "rating": 4.6,
+      "reviews_count": 1202,
+      "corridor": "Broadway Boulevard",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Crave%20Coffee%20Bar&query_place_id=ChIJWTgbxNtv1oYRnjQokqyv-XM",
+      "website": "https://www.cravecoffeebar.com/",
+      "performance_proxy": 78
+    },
+    {
+      "id": "ChIJyQcvquhw1oYRb9EuiziaD2E",
+      "name": "Cafe Desta",
+      "address": "758 S Stone Ave, Tucson, AZ 85701",
+      "category": "coffee",
+      "rating": 4.8,
+      "reviews_count": 888,
+      "corridor": "Stone Avenue",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Desta&query_place_id=ChIJyQcvquhw1oYRb9EuiziaD2E",
+      "website": "http://www.destacafe.com/",
+      "performance_proxy": 78
     },
     {
       "id": "ChIJNeF4n-Ru1oYR1HbQGz30EaA",
@@ -2393,71 +2494,11 @@
       "address": "7053 E Tanque Verde Rd, Tucson, AZ 85715",
       "category": "coffee",
       "rating": 4.5,
-      "reviews_count": 1333,
+      "reviews_count": 1336,
       "corridor": "Tanque Verde Road",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eclectic%20Cafe%20-%20Southwestern%20%26%20American%20Kitchen&query_place_id=ChIJNeF4n-Ru1oYR1HbQGz30EaA",
       "website": "http://eclecticcafetucson.com/",
-      "performance_proxy": 82
-    },
-    {
-      "id": "ChIJNemLZQlx1oYR8GstQ3LN_58",
-      "name": "First Watch",
-      "address": "3460 South Kino Pkwy #160, Tucson, AZ 85713",
-      "category": "breakfast",
-      "rating": 4.6,
-      "reviews_count": 1160,
-      "corridor": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=First%20Watch&query_place_id=ChIJNemLZQlx1oYR8GstQ3LN_58",
-      "website": "https://www.firstwatch.com/locations/the-bridges/?utm_source=gbp-listing&utm_medium=organic&utm_campaign=gbp-listing&utm_content=the-bridges",
-      "performance_proxy": 82
-    },
-    {
-      "id": "ChIJNydUw4Vx1oYRraulLy9dZCM",
-      "name": "Dutch Bros Coffee",
-      "address": "3901 E 22nd St Alvernon, Tucson, AZ 85711",
-      "category": "tea",
-      "rating": 4.7,
-      "reviews_count": 1014,
-      "corridor": "22nd Street",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dutch%20Bros%20Coffee&query_place_id=ChIJNydUw4Vx1oYRraulLy9dZCM",
-      "website": "https://www.dutchbros.com/locations/az/tucson/3901-e-22nd-st.-(alvernon)?y_source=1_MTU0NDk4MzEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "performance_proxy": 82
-    },
-    {
-      "id": "ChIJ8fe168Zx1oYRusCqF4gPiR4",
-      "name": "Buendía Breakfast & Lunch Café",
-      "address": "2530 N 1st Ave, Tucson, AZ 85719",
-      "category": "breakfast",
-      "rating": 4.7,
-      "reviews_count": 1010,
-      "corridor": "First Avenue",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Buend%C3%ADa%20Breakfast%20%26%20Lunch%20Caf%C3%A9&query_place_id=ChIJ8fe168Zx1oYRusCqF4gPiR4",
-      "website": "",
-      "performance_proxy": 82
-    },
-    {
-      "id": "ChIJyQcvquhw1oYRb9EuiziaD2E",
-      "name": "Cafe Desta",
-      "address": "758 S Stone Ave, Tucson, AZ 85701",
-      "category": "tea",
-      "rating": 4.8,
-      "reviews_count": 887,
-      "corridor": "Stone Avenue",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Desta&query_place_id=ChIJyQcvquhw1oYRb9EuiziaD2E",
-      "website": "http://www.destacafe.com/",
-      "performance_proxy": 82
-    },
-    {
-      "id": "ChIJVwggQfN61oYRdkEKc2ps8Ic",
-      "name": "Sunny Daze Café",
-      "address": "4980 S Campbell Ave, Tucson, AZ 85706",
-      "category": "coffee",
-      "rating": 4.4,
-      "reviews_count": 1474,
-      "corridor": "Campbell Avenue",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sunny%20Daze%20Caf%C3%A9&query_place_id=ChIJVwggQfN61oYRdkEKc2ps8Ic",
-      "website": "https://instagram.com/sunny_daze_cafe?igshid=OGQ5ZDc2ODk2ZA==",
-      "performance_proxy": 81
+      "performance_proxy": 77
     },
     {
       "id": "ChIJYbia4bJo1oYRuC1k-MFKK1Q",
@@ -2465,71 +2506,23 @@
       "address": "8735 E Broadway Blvd, Tucson, AZ 85710",
       "category": "coffee",
       "rating": 4.5,
-      "reviews_count": 1323,
+      "reviews_count": 1322,
       "corridor": "Broadway Boulevard",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jethro's%20Cafe%20and%20Tavern&query_place_id=ChIJYbia4bJo1oYRuC1k-MFKK1Q",
       "website": "https://jethros-cafe-and-tavern.site/",
-      "performance_proxy": 81
+      "performance_proxy": 77
     },
     {
-      "id": "ChIJAQAAAFdw1oYR-r2WQhhBLNA",
-      "name": "Barrio Bread",
-      "address": "18 S Eastbourne Ave, Tucson, AZ 85716",
-      "category": "breakfast",
-      "rating": 4.9,
-      "reviews_count": 711,
-      "corridor": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Barrio%20Bread&query_place_id=ChIJAQAAAFdw1oYR-r2WQhhBLNA",
-      "website": "http://barriobread.com/",
-      "performance_proxy": 81
-    },
-    {
-      "id": "ChIJW54Wc8Rw1oYRlRTOkXHPpAU",
-      "name": "Waffle House",
-      "address": "709 W Starr Pass Blvd, Tucson, AZ 85713",
-      "category": "breakfast",
-      "rating": 4.2,
-      "reviews_count": 2039,
-      "corridor": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Waffle%20House&query_place_id=ChIJW54Wc8Rw1oYRlRTOkXHPpAU",
-      "website": "https://www.wafflehouse.com/?olonwp=JjBtp_vMLk25gkYh_bnoiQ",
-      "performance_proxy": 80
-    },
-    {
-      "id": "ChIJJyxnsI9l1oYRp0GfQiA5h-Q",
-      "name": "Joe's Pancake House",
-      "address": "2532 S Kolb Rd, Tucson, AZ 85710",
-      "category": "breakfast",
-      "rating": 4.5,
-      "reviews_count": 1233,
-      "corridor": "Kolb Road",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Joe's%20Pancake%20House&query_place_id=ChIJJyxnsI9l1oYRp0GfQiA5h-Q",
-      "website": "http://www.joespancakehousetucson.com/",
-      "performance_proxy": 80
-    },
-    {
-      "id": "ChIJQUw7MRxm1oYRUzT1IECgmBY",
-      "name": "Margie's Kitchen",
-      "address": "9431 E 22nd St, Tucson, AZ 85710",
-      "category": "breakfast",
-      "rating": 4.6,
-      "reviews_count": 1053,
-      "corridor": "22nd Street",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Margie's%20Kitchen&query_place_id=ChIJQUw7MRxm1oYRUzT1IECgmBY",
-      "website": "http://www.margieskitchenaz.com/",
-      "performance_proxy": 80
-    },
-    {
-      "id": "ChIJZVyl5up51oYRZ9AC7_sTGxM",
+      "id": "ChIJNydUw4Vx1oYRraulLy9dZCM",
       "name": "Dutch Bros Coffee",
-      "address": "1971 W Valencia Rd, Tucson, AZ 85746",
+      "address": "3901 E 22nd St Alvernon, Tucson, AZ 85711",
       "category": "juice",
-      "rating": 4.6,
-      "reviews_count": 1003,
-      "corridor": "Valencia Road",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dutch%20Bros%20Coffee&query_place_id=ChIJZVyl5up51oYRZ9AC7_sTGxM",
-      "website": "https://www.dutchbros.com/locations/az/tucson/1971-valencia-rd?y_source=1_MTUyMjg0ODctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "performance_proxy": 80
+      "rating": 4.7,
+      "reviews_count": 1014,
+      "corridor": "22nd Street",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dutch%20Bros%20Coffee&query_place_id=ChIJNydUw4Vx1oYRraulLy9dZCM",
+      "website": "https://www.dutchbros.com/locations/az/tucson/3901-e-22nd-st.-(alvernon)?y_source=1_MTU0NDk4MzEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "performance_proxy": 77
     }
   ]
 }
